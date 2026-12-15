@@ -7,8 +7,8 @@
    sending fails, the message goes back into the box so it can be sent again. */
 (() => {
   const EMAIL = 'binsobabu@gmail.com';
-  const LINKEDIN = 'https://www.linkedin.com/in/binso-babu-65109919';
-  const CV = 'assets/Binso_Babu_CV.pdf?v=5'; // bump ?v= with each new CV, in index.html too
+  const LINKEDIN = 'https://www.linkedin.com/in/binso-babu';
+  const CV = 'assets/Binso_Babu_CV.pdf?v=6'; // bump ?v= with each new CV, in index.html too
 
   const root = document.querySelector('.chat');
   if (!root) return;
@@ -166,7 +166,7 @@
       words: ['contact', 'email', 'reach', 'hire', 'hiring', 'connect', 'linkedin', 'call', 'phone', 'interview', 'opportunity', 'job opening'],
       chips: ['Send a message', 'Download CV', 'Work authorization'],
       answer: () => `The best ways to reach Binso:
-        <ul><li>Email: ${link(`mailto:${EMAIL}`, EMAIL)}</li><li>LinkedIn: ${link(LINKEDIN, 'linkedin.com/in/binso-babu-65109919', true)}</li></ul>
+        <ul><li>Email: ${link(`mailto:${EMAIL}`, EMAIL)}</li><li>LinkedIn: ${link(LINKEDIN, 'linkedin.com/in/binso-babu', true)}</li></ul>
         I can also pass on a message for you.`,
     },
     {
