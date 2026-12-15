@@ -2,8 +2,9 @@
 
    A small automated assistant in the corner of the page. It answers common
    questions from the content of this site (no AI service, no cost, nothing
-   stored), and it can pass a visitor's message on by email: "Send" opens the
-   visitor's own email app with the message filled in. */
+   stored), and it can pass a visitor's message on: it is sent to Binso by email
+   through window.siteNotes (main.js), never through the visitor's email app. If
+   sending fails, the message goes back into the box so it can be sent again. */
 (() => {
   const EMAIL = 'binsobabu@gmail.com';
   const LINKEDIN = 'https://www.linkedin.com/in/binso-babu-65109919';
@@ -232,7 +233,7 @@
 
   function startMessage() {
     mode = 'message';
-    reply('Of course. Type your message below and include how Binso can reach you. I’ll prepare it for your email app.', ['Cancel']);
+    reply('Of course. Type your message below, and add your email address if you’d like a reply. I’ll send it straight to Binso.', ['Cancel']);
     input.placeholder = 'Write your message...';
     input.focus();
   }
@@ -245,8 +246,27 @@
       if (text === 'Cancel') { mode = 'ask'; input.placeholder = 'Ask about experience, AI, skills...'; reply('No problem. What else would you like to know?'); return; }
       mode = 'ask';
       input.placeholder = 'Ask about experience, AI, skills...';
-      const href = `mailto:${EMAIL}?subject=${encodeURIComponent('Message from your website')}&body=${encodeURIComponent(text)}`;
-      reply(`Here is your message:<blockquote>${esc(text)}</blockquote>${link(href, 'Open my email app to send it')}`, ['Download CV', 'About Binso']);
+      const notes = window.siteNotes;
+      const retry = (msg) => {
+        // Nothing is lost: the message goes back into the box so the visitor can send it again.
+        add(msg);
+        mode = 'message';
+        input.placeholder = 'Write your message...';
+        input.value = text;
+        setChips(['Cancel']);
+      };
+      if (!notes || !notes.enabled()) { retry('Sorry, messages can’t be sent right now. Please try again a little later.'); return; }
+      // Send it directly; an email address inside the message becomes the reply address.
+      const email = (text.match(/[^\s@<>()"',;:]+@[^\s@<>()"',;:]+\.[a-z]{2,}/i) || [''])[0];
+      const typing = add('<span></span><span></span><span></span>');
+      typing.classList.add('msg-typing');
+      setChips([]);
+      notes.send({ message: text, email, source: 'chat' }).then((result) => {
+        typing.remove();
+        if (!result.ok) { retry(esc(notes.failText(result.reason)) + ' Your message is back in the box below.'); return; }
+        add(email ? `Sent! Binso will get your message by email and can reply to ${esc(email)}.` : 'Sent! Binso will get your message by email. If you’d like a reply, send another message with your email address.');
+        setChips(['About Binso', 'Download CV']);
+      });
       return;
     }
     if (text === 'Send a message') { startMessage(); return; }

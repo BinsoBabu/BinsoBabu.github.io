@@ -5,7 +5,6 @@
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const EMAIL = 'binsobabu@gmail.com';
 
   /* ------------------------------------------------ portrait photo
      If assets/img/profile.jpg exists it replaces the initials, in the phone and above
@@ -236,21 +235,63 @@
     onScroll();
   }
 
-  /* ------------------------------------------------ footer note
-     Opens the visitor's own email app with the note filled in. */
+  /* ------------------------------------------------ sending notes
+     Notes go to a small Google Apps Script in Binso's Google account, which emails
+     them to him from his own Gmail (its URL is the "notes-endpoint" meta tag in
+     index.html). The visitor's email app is never opened: if sending fails, the note
+     stays in the form so they can try again. The chat (chat.js) sends its messages
+     the same way, through window.siteNotes. */
+  const pageStart = Date.now();
+  const endpoint = () => ((document.querySelector('meta[name="notes-endpoint"]') || {}).content || '').trim();
+  async function sendNote({ message, email = '', source = 'note', website = '' }) {
+    const url = endpoint();
+    if (!url) return { ok: false, reason: 'no-endpoint' };
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 15000);
+    try {
+      // A plain-text body keeps this a "simple" request, which Apps Script accepts from any site.
+      const res = await fetch(url, {
+        method: 'POST',
+        body: JSON.stringify({ message, email, source, website, page: location.href.split('#')[0], elapsed: Date.now() - pageStart }),
+        signal: ctrl.signal,
+      });
+      const data = await res.json().catch(() => ({}));
+      return data.ok ? { ok: true } : { ok: false, reason: data.error || 'server' };
+    } catch (err) {
+      return { ok: false, reason: 'network' };
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+  const failText = (reason) => reason === 'busy'
+    ? 'Sorry, a lot of notes arrived in the last hour. Please try again a little later.'
+    : 'Sorry, the note couldn’t be sent just now. Please check your connection and try again.';
+  window.siteNotes = { send: sendNote, failText, enabled: () => !!endpoint() };
+
+  /* ------------------------------------------------ footer note */
   const note = $('.footer-note');
   if (note) {
-    note.addEventListener('submit', (e) => {
+    const status = $('.fn-status', note);
+    const btn = $('button[type="submit"]', note);
+    const say = (text, cls) => {
+      status.className = 'fn-status' + (cls ? ` ${cls}` : '');
+      status.textContent = text;
+    };
+    note.addEventListener('submit', async (e) => {
       e.preventDefault();
       const msg = note.message.value.trim();
       const from = note.email.value.trim();
-      const status = $('.fn-status', note);
-      status.className = 'fn-status';
-      if (!msg) { status.textContent = 'Please write a note first.'; status.classList.add('is-err'); note.message.focus(); return; }
-      const body = msg + (from ? `\n\nReply to: ${from}` : '');
-      window.location.href = `mailto:${EMAIL}?subject=${encodeURIComponent('A note from your website')}&body=${encodeURIComponent(body)}`;
-      status.textContent = 'Your email app should open with the note ready to send. Thank you!';
-      status.classList.add('is-ok');
+      if (!msg) { say('Please write a note first.', 'is-err'); note.message.focus(); return; }
+      if (from && !note.email.checkValidity()) { say('That email address doesn’t look right. Please fix it, or leave it empty.', 'is-err'); note.email.focus(); return; }
+      btn.disabled = true; btn.textContent = 'Sending…'; say('');
+      const result = await sendNote({ message: msg, email: from, source: 'note', website: note.website ? note.website.value : '' });
+      btn.disabled = false; btn.textContent = 'Send note';
+      if (result.ok) {
+        note.reset();
+        say(from ? 'Thank you! Your note was sent to Binso, and he can reply to your email.' : 'Thank you! Your note was sent to Binso.', 'is-ok');
+      } else {
+        say(failText(result.reason), 'is-err'); // the note stays in the form
+      }
     });
   }
 })();
