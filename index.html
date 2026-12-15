@@ -1,0 +1,1276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Binso Palappillil Babu · Solutions Architect</title>
+  <meta name="description" content="Binso Palappillil Babu: mobile and enterprise solutions architect and engineering leader with 15 years of experience building secure, large-scale platforms for healthcare, hospitality and media.">
+  <meta name="author" content="Binso Palappillil Babu">
+  <meta name="theme-color" content="#163c70">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Binso Palappillil Babu · Solutions Architect">
+  <meta property="og:description" content="Mobile and enterprise solutions architect, engineering leader and applied AI practitioner.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Spectral:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css?v=56">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Line icons used across the page -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3 3 7.5 12 12l9-4.5z"/><path d="M3 12l9 4.5 9-4.5"/><path d="M3 16.5 12 21l9-4.5"/></symbol>
+    <symbol id="i-mobile" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18.5h2"/></symbol>
+    <symbol id="i-tablet" viewBox="0 0 24 24"><rect x="4" y="2.5" width="16" height="19" rx="2"/><path d="M11 18.5h2"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18.5h10.5a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.6 9.2 4.7 4.7 0 0 0 7 18.5z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.3 7.5 9.5 4.3-1.2 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.2 2.2 4.2-4.4"/></symbol>
+    <symbol id="i-agent" viewBox="0 0 24 24"><rect x="4.5" y="8" width="15" height="11.5" rx="3"/><path d="M12 4.6V8"/><circle cx="12" cy="3.6" r="1"/><path d="M9.3 12.6v1.2M14.7 12.6v1.2"/><path d="M2.5 12.5v3M21.5 12.5v3"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19.5c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><circle cx="16.8" cy="9" r="2.5"/><path d="M15.8 14.6c2.4-.3 4.3 1.2 4.9 4.4"/></symbol>
+    <symbol id="i-branch" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="7" r="2"/><path d="M6 7v10"/><path d="M18 9c0 4.5-6.5 4-11 8.2"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 5.5H5a3 3 0 0 0 3 4M16 5.5h3a3 3 0 0 1-3 4"/><path d="M12 13v3.5M8.5 20h7M9.5 20l.5-3.5h4l.5 3.5"/></symbol>
+    <symbol id="i-cert" viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="12" rx="1.5"/><path d="M7 8h7M7 11h5"/><circle cx="16.5" cy="15.5" r="2.5"/><path d="m15.2 17.6-.7 3.4 2-1 2 1-.7-3.4"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2.5 9 12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11v4.5c1.6 1.6 3.6 2.4 5.5 2.4s3.9-.8 5.5-2.4V11"/><path d="M21.5 9v5"/></symbol>
+    <symbol id="i-ship" viewBox="0 0 24 24"><path d="M3 14.5l2.2 5h13.6l2.2-5z"/><path d="M6 14.5V10h12v4.5"/><path d="M9 10V6.5h6V10"/><path d="M12 6.5V3.5"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8.5 8-4 4 4 4M15.5 8l4 4-4 4M13.5 5.5l-3 13"/></symbol>
+    <symbol id="i-braces" viewBox="0 0 24 24"><path d="M8.5 4C6.5 4 6 5 6 6.5v3C6 10.7 5.2 12 4 12c1.2 0 2 1.3 2 2.5v3C6 19 6.5 20 8.5 20M15.5 4c2 0 2.5 1 2.5 2.5v3c0 1.2.8 2.5 2 2.5-1.2 0-2 1.3-2 2.5v3c0 1.5-.5 2.5-2.5 2.5"/></symbol>
+    <symbol id="i-cycle" viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-14.5 4.6M4 12a8 8 0 0 1 14.5-4.6"/><path d="M18.5 3.5v4h-4M5.5 20.5v-4h4"/></symbol>
+    <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3.5h6M10 3.5v6L5 19a1.5 1.5 0 0 0 1.3 2h11.4a1.5 1.5 0 0 0 1.3-2l-5-9.5v-6"/><path d="M7.5 15h9"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3.5l1.8 5 5 1.8-5 1.8-1.8 5-1.8-5-5-1.8 5-1.8z"/><path d="M18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M3.5 5.5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H9l-3.5 3v-3a2 2 0 0 1-2-2z"/><path d="M18 8.5h.5a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2v3L15 17.5h-4a2 2 0 0 1-2-2"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3.5v11M7.5 10.5 12 15l4.5-4.5"/><path d="M4.5 16.5v2.5a1.5 1.5 0 0 0 1.5 1.5h12a1.5 1.5 0 0 0 1.5-1.5v-2.5"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-chev-left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+    <symbol id="i-chev-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></symbol>
+  </defs>
+</svg>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">Binso Palappillil Babu</a>
+    <nav class="site-nav" aria-label="Sections">
+      <a href="#highlights" data-label="Highlights">Highlights</a>
+      <a href="#expertise" data-label="Expertise">Expertise</a>
+      <a href="#work" data-label="Work">Work</a>
+      <a href="#experience" data-label="Experience">Experience</a>
+      <a href="#skills" data-label="Skills">Skills</a>
+      <a href="#recognition" data-label="Awards">Awards</a>
+      <a href="#education" data-label="Education">Education</a>
+      <a class="nav-cv" href="assets/Binso_Babu_CV.pdf" target="_blank" rel="noopener">CV</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============================ hero ============================ -->
+  <section id="top" class="hero" aria-label="Introduction">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <!-- Greeting: his round photo says "Hi!" (assets/img/profile.jpg; the initials show if it is missing). -->
+        <div class="hero-hello">
+          <div class="hero-avatar"><span class="ha-in"><span class="ha-initials" aria-hidden="true">BB</span><img src="assets/img/profile.jpg" alt="Portrait of Binso Palappillil Babu" width="735" height="960"></span></div>
+          <p class="hh-hi">Hi!<span class="hw-wave" aria-hidden="true">👋</span></p>
+          <p class="hero-welcome">Welcome to my space, where <span class="hw-k" style="--d:0.9s"><b>architecture</b><span class="hw-ic" style="--a:#7b97e6;--b:#1e3f86" aria-hidden="true"><svg class="ic"><use href="#i-layers"/></svg></span></span> meets scale, <span class="hw-k" style="--d:1.3s"><b>security</b><span class="hw-ic" style="--a:#4fdc94;--b:#138a63" aria-hidden="true"><svg class="ic"><use href="#i-shield"/></svg></span></span> earns trust, and <span class="hw-k" style="--d:1.7s"><b>AI</b><span class="hw-ic" style="--a:#b195ff;--b:#5834cd" aria-hidden="true"><svg class="ic"><use href="#i-agent"/></svg></span></span> speeds up the delivery of <span class="hw-k" style="--d:2.1s"><b>mobile</b><span class="hw-ic hw-emoji" style="--a:#5aa7ff;--b:#1551cb" aria-hidden="true"><svg class="ic"><use href="#i-mobile"/></svg></span></span> apps millions rely on.</p>
+        </div>
+        <h1 class="hero-name">Binso Palappillil Babu</h1>
+        <p class="hero-role">Mobile &amp; Enterprise Solutions Architect &middot; Engineering Leader<br><span>Software Architect I at UST</span> &middot; Richmond, Virginia</p>
+        <p class="hero-auth"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.6 6.3 5 8.6l4.4-5"/></svg>H-1B visa holder · Authorized to work in the U.S.</p>
+        <p class="hero-lede">I design and lead the delivery of <strong>secure, large-scale mobile and enterprise platforms</strong> for healthcare, hospitality and media, drawing on <strong>15 years</strong> of architecture and hands-on engineering. I lead architecture for <strong>Elevance Health’s Sydney Health Provider Finder</strong>, used by <strong>10M+ people</strong>, and bring <strong>LLM-powered AI agents</strong> and <strong>agentic workflows</strong> into code review, test generation and CI/CD. My solutions meet <em>HIPAA, PCI-DSS and GDPR</em> requirements.</p>
+        <div class="hero-connect">
+          <p class="connect-label">Connect with me</p>
+          <ul class="hero-links">
+            <li>
+              <a class="hero-logo" href="mailto:binsobabu@gmail.com" data-tip="Email" aria-label="Email binsobabu@gmail.com">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#1e4f91"/><rect x="7" y="10" width="18" height="12" rx="1.5" fill="none" stroke="#fff" stroke-width="1.8"/><path d="m7.6 11 8.4 6.4 8.4-6.4" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              </a>
+            </li>
+            <li>
+              <a class="hero-logo" href="https://www.linkedin.com/in/binso-babu-65109919" target="_blank" rel="noopener" data-tip="LinkedIn" aria-label="LinkedIn profile">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#0a66c2"/><path fill="#fff" d="M9.2 12.6h3v10h-3zM10.7 7.8a1.75 1.75 0 1 1 0 3.5 1.75 1.75 0 0 1 0-3.5zM14.4 12.6h2.9v1.4h.04c.4-.76 1.38-1.56 2.84-1.56 3.04 0 3.6 2 3.6 4.6v5.56h-3v-4.93c0-1.18-.02-2.7-1.64-2.7-1.65 0-1.9 1.28-1.9 2.6v5.03h-3z"/></svg>
+              </a>
+            </li>
+            <li>
+              <!-- Opens the CV in a viewer on the page (main.js); on phones, or without JavaScript, in a new tab. -->
+              <a class="hero-btn cv-preview" href="assets/Binso_Babu_CV.pdf" target="_blank" rel="noopener" aria-haspopup="dialog">
+                <svg class="btn-icon" aria-hidden="true"><use href="#i-eye"/></svg>Preview CV
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="hero-aside">
+        <!-- An interactive phone: the home screen holds the nine core competencies as apps (phone.js). -->
+        <div class="phone-stage">
+          <div class="float-card fc-left" aria-hidden="true">
+            <span class="fc-ic" style="--a:#5aa7ff;--b:#1551cb"><svg class="ic"><use href="#i-mobile"/></svg></span>
+            <span><b>15 years</b><small>mobile &amp; enterprise platforms</small></span>
+          </div>
+          <div class="float-card fc-right" aria-hidden="true">
+            <span class="fc-ic" style="--a:#b195ff;--b:#5834cd"><svg class="ic"><use href="#i-agent"/></svg></span>
+            <span><b>AI agents</b><small>in code review, testing and CI/CD</small></span>
+          </div>
+          <div class="float-card fc-left fc-low" aria-hidden="true">
+            <span class="fc-ic" style="--a:#ffb766;--b:#d5602a"><svg class="ic"><use href="#i-layers"/></svg></span>
+            <span><b>3 industries</b><small>healthcare, hospitality and media</small></span>
+          </div>
+          <div class="phone" role="region" aria-label="Interactive phone: tap an app to explore my core competencies">
+            <span class="ph-btn ph-btn-1" aria-hidden="true"></span><span class="ph-btn ph-btn-2" aria-hidden="true"></span><span class="ph-btn ph-btn-3" aria-hidden="true"></span>
+            <div class="ph-screen">
+              <div class="ph-status" aria-hidden="true">
+                <span class="ph-clock">9:41</span>
+                <span class="ph-island"></span>
+                <span class="ph-icons"><svg viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg viewBox="0 0 16 12"><path d="M8 11.5 5.6 8.9a3.4 3.4 0 0 1 4.8 0z"/><path d="M3.4 6.6a6.6 6.6 0 0 1 9.2 0l-1.4 1.5a4.6 4.6 0 0 0-6.4 0z"/><path d="M1.2 4.3a9.8 9.8 0 0 1 13.6 0l-1.4 1.5a7.8 7.8 0 0 0-10.8 0z"/></svg><span class="ph-batt"><i></i></span></span>
+              </div>
+              <div class="ph-view ph-home">
+                <div class="ph-profile">
+                  <div class="ph-avatar">
+                    <span class="portrait-initials" aria-hidden="true">BB</span>
+                    <!-- The photo is assets/img/profile.jpg; without it the initials show. -->
+                    <img class="portrait-photo" src="assets/img/profile.jpg" alt="Portrait of Binso Palappillil Babu" hidden>
+                  </div>
+                  <p class="ph-name">Binso Palappillil Babu</p>
+                  <p class="ph-role">Software Architect I · UST</p>
+                </div>
+                <p class="ph-label"><span>Core competencies</span><span class="ph-hint"><svg viewBox="0 0 16 16" aria-hidden="true"><circle class="tap-ring" cx="8" cy="8" r="5.6"/><circle cx="8" cy="8" r="2.6"/></svg>Tap to explore</span></p>
+                <ul class="ph-apps">
+                <li><a class="ph-app" href="#work" data-app="arch" style="--a:#7b97e6;--b:#1e3f86"><span class="ph-ic"><svg class="ic"><use href="#i-layers"/></svg></span><span class="ph-app-name">Architecture</span></a></li>
+                <li><a class="ph-app" href="#work" data-app="mobile" style="--a:#5aa7ff;--b:#1551cb"><span class="ph-ic"><svg class="ic"><use href="#i-mobile"/></svg></span><span class="ph-app-name">Mobile</span></a></li>
+                <li><a class="ph-app" href="#work" data-app="mfe" style="--a:#4fd1e8;--b:#0b7fa6"><span class="ph-ic"><svg class="ic"><use href="#i-grid"/></svg></span><span class="ph-app-name">Micro-frontends</span></a></li>
+                <li><a class="ph-app" href="#skills" data-app="ai" style="--a:#b195ff;--b:#5834cd"><span class="ph-ic"><svg class="ic"><use href="#i-agent"/></svg></span><span class="ph-app-name">AI agents</span></a></li>
+                <li><a class="ph-app" href="#work" data-app="flows" style="--a:#2fd6bd;--b:#00727a"><span class="ph-ic"><svg class="ic"><use href="#i-cycle"/></svg></span><span class="ph-app-name">Agentic flows</span></a></li>
+                <li><a class="ph-app" href="#work" data-app="adopt" style="--a:#ff8fbf;--b:#c2306c"><span class="ph-ic"><svg class="ic"><use href="#i-spark"/></svg></span><span class="ph-app-name">AI adoption</span></a></li>
+                <li><a class="ph-app" href="#experience" data-app="lead" style="--a:#52c6f7;--b:#1664a9"><span class="ph-ic"><svg class="ic"><use href="#i-users"/></svg></span><span class="ph-app-name">Leadership</span></a></li>
+                <li><a class="ph-app" href="#expertise" data-app="sec" style="--a:#4fdc94;--b:#138a63"><span class="ph-ic"><svg class="ic"><use href="#i-shield"/></svg></span><span class="ph-app-name">Security</span></a></li>
+                <li><a class="ph-app" href="#experience" data-app="people" style="--a:#ffb766;--b:#d5602a"><span class="ph-ic"><svg class="ic"><use href="#i-chat"/></svg></span><span class="ph-app-name">Stakeholders</span></a></li>
+                </ul>
+                <button class="ph-guide" type="button" data-app="guide">
+                  <span class="ph-bot" aria-hidden="true"></span>
+                  <span class="ph-guide-text"><b>Ask my AI guide</b><small>Pick a question to explore</small></span>
+                  <span class="ph-chev" aria-hidden="true">›</span>
+                </button>
+              </div>
+              <div class="ph-view ph-page" aria-live="polite" hidden></div>
+              <button class="ph-homebar" type="button" aria-label="Back to the home screen"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= highlights ========================= -->
+  <section id="highlights" class="section section-tint section-band" aria-labelledby="hl-title">
+    <!-- AI-assisted mobile engineering: a short looping video that opens the Highlights section (band-video.js). -->
+    <div class="pipe band-video">
+      <!-- Left: the agent's workflow, ticking along with the video (band-video.js reads its playback time). -->
+      <div class="band-side band-left" aria-hidden="true">
+        <div class="band-panel">
+          <p class="band-kicker">Agentic workflow</p>
+          <ol class="wf-steps">
+            <li class="wf-step"><span class="wf-dot"><svg class="ic"><use href="#i-agent"/></svg></span><span class="wf-text"><span class="wf-label">Read the request</span><span class="wf-bar"><i></i></span></span></li>
+            <li class="wf-step"><span class="wf-dot"><svg class="ic"><use href="#i-code"/></svg></span><span class="wf-text"><span class="wf-label">Write SwiftUI code</span><span class="wf-bar"><i></i></span></span></li>
+            <li class="wf-step"><span class="wf-dot"><svg class="ic"><use href="#i-cycle"/></svg></span><span class="wf-text"><span class="wf-label">Build and test</span><span class="wf-bar"><i></i></span></span></li>
+            <li class="wf-step"><span class="wf-dot"><svg class="ic"><use href="#i-mobile"/></svg></span><span class="wf-text"><span class="wf-label">Preview on the phone</span><span class="wf-bar"><i></i></span></span></li>
+          </ol>
+        </div>
+        <span class="band-link"><i></i></span>
+      </div>
+      <video class="band-clip" muted loop playsinline preload="auto" width="1280" height="340" poster="assets/video/ai-agent-poster.jpg" aria-label="Short looping video: AI-assisted mobile engineering, from code to screen. An AI agent reviews Swift Charts code on a laptop, and the weekly activity chart appears on a phone.">
+        <source src="assets/video/ai-agent.mp4" type="video/mp4">
+      </video>
+      <!-- Right: results from the CV, counting up when the band comes into view. -->
+      <div class="band-side band-right" aria-hidden="true">
+        <span class="band-link"><i></i></span>
+        <div class="band-panel">
+          <p class="band-kicker">Impact in production</p>
+          <ul class="kpi-list">
+            <li class="kpi"><span class="kpi-v" data-from="0" data-to="10" data-suffix="M+">10M+</span><span class="kpi-text"><span class="kpi-l">app users</span><span class="kpi-bar" style="--from:0%;--to:100%"><i></i></span></span></li>
+            <li class="kpi"><span class="kpi-v" data-from="240" data-to="45" data-suffix=" min">45 min</span><span class="kpi-text"><span class="kpi-l">release time<span class="kpi-extra">, was 4 h</span></span><span class="kpi-bar" style="--from:100%;--to:19%"><i></i></span></span></li>
+            <li class="kpi"><span class="kpi-v" data-from="0" data-to="85" data-suffix="%+">85%+</span><span class="kpi-text"><span class="kpi-l">test coverage</span><span class="kpi-bar" style="--from:0%;--to:85%"><i></i></span></span></li>
+            <li class="kpi"><span class="kpi-v" data-from="0" data-to="40" data-prefix="−" data-suffix="%">−40%</span><span class="kpi-text"><span class="kpi-l">defects</span><span class="kpi-bar" style="--from:100%;--to:60%"><i></i></span></span></li>
+          </ul>
+        </div>
+      </div>
+      <p class="band-cap">AI-assisted mobile engineering, from code to screen</p>
+      <button class="pipe-toggle" type="button" aria-pressed="false" aria-label="Pause the video">
+        <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+        <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg>
+      </button>
+    </div>
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="hl-title" class="section-title">Highlights</h2>
+        <p class="section-note">Recognition, leadership and recent work</p>
+      </div>
+      <div class="hl-carousel">
+        <button class="car-arrow car-prev" type="button" aria-label="Previous highlights"><svg aria-hidden="true"><use href="#i-chev-left"/></svg></button>
+        <ul class="hl-track" id="hl-track">
+
+          <li class="hl-card">
+            <div class="hl-art" aria-hidden="true">
+              <svg viewBox="0 0 320 150" class="art art-award">
+                <g class="tw"><path d="M64 34l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/></g>
+                <g class="tw d2"><path d="M262 30l2.4 6.4 6.4 2.4-6.4 2.4-2.4 6.4-2.4-6.4-6.4-2.4 6.4-2.4z"/></g>
+                <g class="tw d3"><path d="M246 112l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></g>
+                <rect x="38" y="84" width="62" height="26" rx="13" class="chip"/><text x="69" y="102" class="chip-t">2022</text>
+                <rect x="220" y="84" width="62" height="26" rx="13" class="chip"/><text x="251" y="102" class="chip-t">2024</text>
+                <g class="cup">
+                  <path d="M134 34h52v26a26 26 0 0 1-52 0z" class="cup-body"/>
+                  <path d="M134 41h-11a14 14 0 0 0 14 18M186 41h11a14 14 0 0 1-14 18" class="cup-line"/>
+                  <path d="M160 86v14M145 122h30l-3-14h-24z" class="cup-line"/>
+                  <path d="M160 44l3.6 7.4 8 1.1-5.8 5.6 1.4 8-7.2-3.8-7.2 3.8 1.4-8-5.8-5.6 8-1.1z" class="cup-star"/>
+                </g>
+              </svg>
+            </div>
+            <div class="hl-body">
+              <div class="hl-meta"><span class="hl-tag"><svg class="ic"><use href="#i-trophy"/></svg>Award</span><span class="hl-date"><svg class="ic"><use href="#i-calendar"/></svg>2022 &amp; 2024</span></div>
+              <h3>Best Execution Mindset Award, twice</h3>
+              <p>Recognized by UST in 2022 and again in 2024. Earlier honors include the Excellence Award (2020) and Department Champ (2019) at IBS Software.</p>
+              <a class="hl-link" href="#awards">See all awards</a>
+            </div>
+          </li>
+
+          <li class="hl-card">
+            <div class="hl-art" aria-hidden="true">
+              <svg viewBox="0 0 320 150" class="art art-map">
+                <rect x="96" y="10" width="86" height="132" rx="13" class="phone"/>
+                <rect x="105" y="24" width="68" height="13" rx="6.5" class="search"/>
+                <circle cx="113" cy="30.5" r="3" class="search-ic"/>
+                <rect x="121" y="28.5" width="30" height="4" rx="2" class="search-bar"/>
+                <path d="M104 46h70v86h-70z" class="map"/>
+                <path d="M104 70h70M104 100h70M126 46v86M152 46v86" class="map-grid"/>
+                <path d="M118 118 C128 96, 150 108, 160 78" class="route"/>
+                <g class="pin p1"><path d="M118 118c-5-6-8-9.5-8-13a8 8 0 0 1 16 0c0 3.5-3 7-8 13z"/><circle cx="118" cy="105" r="2.6" class="pin-dot"/></g>
+                <g class="pin p2"><path d="M160 78c-5-6-8-9.5-8-13a8 8 0 0 1 16 0c0 3.5-3 7-8 13z"/><circle cx="160" cy="65" r="2.6" class="pin-dot"/></g>
+                <g class="pin p3"><path d="M140 104c-4-5-6.5-8-6.5-10.6a6.5 6.5 0 0 1 13 0c0 2.6-2.5 5.6-6.5 10.6z"/><circle cx="140" cy="93.5" r="2.1" class="pin-dot"/></g>
+                <text x="206" y="74" class="big">10M+</text>
+                <text x="207" y="94" class="small">people use the app</text>
+              </svg>
+            </div>
+            <div class="hl-body">
+              <div class="hl-meta"><span class="hl-tag"><svg class="ic"><use href="#i-layers"/></svg>Architecture</span><span class="hl-date"><svg class="ic"><use href="#i-calendar"/></svg>2021 – Present</span></div>
+              <h3>Leading architecture for Sydney Health Provider Finder</h3>
+              <p>Elevance Health’s provider search, redesigned end to end on a micro-frontend Nx monorepo with a shared Storybook component library.</p>
+              <a class="hl-link" href="#work" data-tab="provider">Explore the project</a>
+            </div>
+          </li>
+
+          <li class="hl-card">
+            <div class="hl-art" aria-hidden="true">
+              <svg viewBox="0 0 320 150" class="art art-ai">
+                <path d="M118 75 H162" class="link"/>
+                <circle r="3.5" class="link-dot"><animateMotion dur="1.6s" repeatCount="indefinite" path="M118 75 H162"/></circle>
+                <g class="bot">
+                  <path d="M88 36v10" class="bot-line"/><circle cx="88" cy="33" r="3.5" class="bot-ant"/>
+                  <rect x="58" y="46" width="60" height="50" rx="12" class="bot-head"/>
+                  <g class="bot-eyes"><rect x="74" y="64" width="6" height="10" rx="3"/><rect x="96" y="64" width="6" height="10" rx="3"/></g>
+                  <path d="M78 84h20" class="bot-line"/>
+                </g>
+                <text x="88" y="118" class="small mid">AI agent</text>
+                <rect x="166" y="26" width="128" height="98" rx="10" class="panel"/>
+                <circle cx="179" cy="38" r="2.6" class="dot1"/><circle cx="188" cy="38" r="2.6" class="dot2"/><circle cx="197" cy="38" r="2.6" class="dot3"/>
+                <g class="code">
+                  <rect x="178" y="52" width="70" height="6" rx="3" class="l1"/>
+                  <rect x="190" y="65" width="86" height="6" rx="3" class="l2"/>
+                  <rect x="190" y="78" width="54" height="6" rx="3" class="l3"/>
+                  <rect x="178" y="91" width="76" height="6" rx="3" class="l4"/>
+                  <rect x="178" y="104" width="40" height="6" rx="3" class="l5"/>
+                </g>
+                <g class="ok"><circle cx="276" cy="106" r="10"/><path d="m271 106 3.5 3.5 6.5-7"/></g>
+              </svg>
+            </div>
+            <div class="hl-body">
+              <div class="hl-meta"><span class="hl-tag"><svg class="ic"><use href="#i-agent"/></svg>Applied AI</span><span class="hl-date"><svg class="ic"><use href="#i-calendar"/></svg>Current</span></div>
+              <h3>Bringing AI agents into everyday engineering</h3>
+              <p>Introduced AI coding assistants (GitHub Copilot, Cursor, ChatGPT) and agentic workflows for code review, test generation and CI/CD automation.</p>
+              <a class="hl-link" href="#work" data-tab="ai">See how</a>
+            </div>
+          </li>
+
+          <li class="hl-card">
+            <div class="hl-art" aria-hidden="true">
+              <svg viewBox="0 0 320 150" class="art art-time">
+                <g class="clock"><circle cx="52" cy="52" r="20"/><path d="M52 40v12" class="hand-m"/><path d="M52 52l8 5" class="hand-h"/></g>
+                <text x="84" y="48" class="small strong">Release time</text>
+                <text x="84" y="64" class="small">Jenkins · Fastlane · SonarQube · CodePush</text>
+                <rect x="40" y="86" width="240" height="14" rx="7" class="bar-old"/>
+                <text x="286" y="97.5" class="small">4 h</text>
+                <rect x="40" y="112" width="240" height="14" rx="7" class="bar-new"/>
+                <text x="94" y="123.5" class="small strong new-label">&lt; 45 min</text>
+              </svg>
+            </div>
+            <div class="hl-body">
+              <div class="hl-meta"><span class="hl-tag"><svg class="ic"><use href="#i-branch"/></svg>Delivery</span><span class="hl-date"><svg class="ic"><use href="#i-calendar"/></svg>Elevance Health</span></div>
+              <h3>Releases cut from 4 hours to under 45 minutes</h3>
+              <p>Modernized CI/CD with Jenkins, Fastlane, SonarQube quality gates, Jest/Detox testing and CodePush OTA updates, and cut defects by 40%.</p>
+              <a class="hl-link" href="#work" data-tab="provider">Explore the project</a>
+            </div>
+          </li>
+
+          <li class="hl-card">
+            <div class="hl-art" aria-hidden="true">
+              <svg viewBox="0 0 320 150" class="art art-cert">
+                <g class="tw"><path d="M60 40l2.6 7 7 2.6-7 2.6-2.6 7-2.6-7-7-2.6 7-2.6z"/></g>
+                <g class="tw d3"><path d="M270 104l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></g>
+                <rect x="82" y="20" width="156" height="110" rx="8" class="paper"/>
+                <rect x="90" y="28" width="140" height="94" rx="5" class="frame"/>
+                <text x="160" y="52" class="cert-t">Certificate</text>
+                <text x="160" y="68" class="small mid">AI for Developers</text>
+                <rect x="112" y="80" width="96" height="4" rx="2" class="ln"/>
+                <rect x="124" y="90" width="72" height="4" rx="2" class="ln"/>
+                <g class="seal"><path d="M216 112l-6 20 8-4 6 6 2-20z" class="ribbon"/><circle cx="218" cy="108" r="13" class="seal-c"/><path d="M218 100l2.4 4.8 5.2.8-3.8 3.7.9 5.2-4.7-2.5-4.7 2.5.9-5.2-3.8-3.7 5.2-.8z" class="seal-s"/></g>
+              </svg>
+            </div>
+            <div class="hl-body">
+              <div class="hl-meta"><span class="hl-tag"><svg class="ic"><use href="#i-cert"/></svg>Learning</span><span class="hl-date"><svg class="ic"><use href="#i-calendar"/></svg>Certification</span></div>
+              <h3>AI for Developers with GitHub Copilot, Cursor AI and ChatGPT</h3>
+              <p>One of five certifications, alongside Software Architecture: From Developer to Architect and HIPAA Privacy and Security.</p>
+              <a class="hl-link" href="#certifications">See certifications</a>
+            </div>
+          </li>
+
+        </ul>
+        <button class="car-arrow car-next" type="button" aria-label="Next highlights"><svg aria-hidden="true"><use href="#i-chev-right"/></svg></button>
+      </div>
+      <div class="car-dots" id="hl-dots" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- ========================== expertise ========================== -->
+  <section id="expertise" class="section" aria-labelledby="expertise-title">
+    <div class="wrap">
+      <h2 id="expertise-title" class="section-title">Expertise</h2>
+      <div class="ri">
+        <p class="ri-area"><b>Mobile and enterprise solution architecture</b>: secure, large-scale platforms for healthcare, hospitality and media, built by teams that deliver quickly and reliably, with <b>applied AI</b> to raise delivery speed and software quality.</p>
+      </div>
+
+      <!-- Expertise map: six areas around a hub (expertise.js). Without the script the cards show as a grid. -->
+      <div class="xm">
+        <div class="xm-map">
+          <svg class="xm-lines" viewBox="0 0 400 400" aria-hidden="true">
+            <circle class="xm-orbit" cx="200" cy="200" r="152"/>
+            <circle class="xm-orbit xm-orbit-in" cx="200" cy="200" r="100"/>
+          <line class="xm-spoke" x1="200" y1="200" x2="200.0" y2="48.0"/>
+          <line class="xm-spoke" x1="200" y1="200" x2="331.6" y2="124.0"/>
+          <line class="xm-spoke" x1="200" y1="200" x2="331.6" y2="276.0"/>
+          <line class="xm-spoke" x1="200" y1="200" x2="200.0" y2="352.0"/>
+          <line class="xm-spoke" x1="200" y1="200" x2="68.4" y2="276.0"/>
+          <line class="xm-spoke" x1="200" y1="200" x2="68.4" y2="124.0"/>
+          </svg>
+          <div class="xm-hub" aria-hidden="true"><span class="xm-hub-val">10M+</span><span class="xm-hub-label">people use the Sydney Health app</span></div>
+          <div class="xm-nodes" role="tablist" aria-label="Areas of expertise">
+          <button class="xm-node" type="button" id="xm-t-arch" aria-controls="xm-p-arch" style="--x:50.0%;--y:12.0%;--a:#6aa5ff;--b:#1e6fd0"><span class="xm-ic"><svg class="xm-ring" viewBox="0 0 80 80" aria-hidden="true"><circle class="xm-track" cx="40" cy="40" r="37"/><circle class="xm-prog" cx="40" cy="40" r="37" pathLength="100"/></svg><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg></span><span class="xm-name">Architecture</span></button>
+          <button class="xm-node" type="button" id="xm-t-mobile" aria-controls="xm-p-mobile" style="--x:82.9%;--y:31.0%;--a:#4fd1e8;--b:#0b8bb0"><span class="xm-ic"><svg class="xm-ring" viewBox="0 0 80 80" aria-hidden="true"><circle class="xm-track" cx="40" cy="40" r="37"/><circle class="xm-prog" cx="40" cy="40" r="37" pathLength="100"/></svg><svg class="ic" aria-hidden="true"><use href="#i-mobile"/></svg></span><span class="xm-name">Mobile</span></button>
+          <button class="xm-node" type="button" id="xm-t-ai" aria-controls="xm-p-ai" style="--x:82.9%;--y:69.0%;--a:#a99bff;--b:#5b5fc7"><span class="xm-ic"><svg class="xm-ring" viewBox="0 0 80 80" aria-hidden="true"><circle class="xm-track" cx="40" cy="40" r="37"/><circle class="xm-prog" cx="40" cy="40" r="37" pathLength="100"/></svg><svg class="ic" aria-hidden="true"><use href="#i-agent"/></svg></span><span class="xm-name">Applied AI</span></button>
+          <button class="xm-node" type="button" id="xm-t-sec" aria-controls="xm-p-sec" style="--x:50.0%;--y:88.0%;--a:#4fdc94;--b:#138a63"><span class="xm-ic"><svg class="xm-ring" viewBox="0 0 80 80" aria-hidden="true"><circle class="xm-track" cx="40" cy="40" r="37"/><circle class="xm-prog" cx="40" cy="40" r="37" pathLength="100"/></svg><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg></span><span class="xm-name">Security</span></button>
+          <button class="xm-node" type="button" id="xm-t-lead" aria-controls="xm-p-lead" style="--x:17.1%;--y:69.0%;--a:#f5c46b;--b:#b7791f"><span class="xm-ic"><svg class="xm-ring" viewBox="0 0 80 80" aria-hidden="true"><circle class="xm-track" cx="40" cy="40" r="37"/><circle class="xm-prog" cx="40" cy="40" r="37" pathLength="100"/></svg><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg></span><span class="xm-name">Leadership</span></button>
+          <button class="xm-node" type="button" id="xm-t-devops" aria-controls="xm-p-devops" style="--x:17.1%;--y:31.0%;--a:#ff8fbf;--b:#be3a6b"><span class="xm-ic"><svg class="xm-ring" viewBox="0 0 80 80" aria-hidden="true"><circle class="xm-track" cx="40" cy="40" r="37"/><circle class="xm-prog" cx="40" cy="40" r="37" pathLength="100"/></svg><svg class="ic" aria-hidden="true"><use href="#i-branch"/></svg></span><span class="xm-name">DevOps</span></button>
+          </div>
+        </div>
+        <div class="xm-side">
+          <div class="xm-bar">
+            <span class="xm-count" aria-hidden="true">1 / 6</span>
+            <span class="xm-hint">Select an area on the map, or use the arrows</span>
+            <span class="xm-arrows"><button type="button" data-xm-step="-1" aria-label="Previous area"><svg class="ic" aria-hidden="true"><use href="#i-chev-left"/></svg></button><button type="button" data-xm-step="1" aria-label="Next area"><svg class="ic" aria-hidden="true"><use href="#i-chev-right"/></svg></button></span>
+          </div>
+          <div class="theme-grid xm-panels">
+          <article class="theme-card" id="xm-p-arch" style="--accent:#1e6fd0;--a:#6aa5ff;--b:#1e6fd0">
+            <div class="theme-top"><span class="theme-icon"><svg class="ic"><use href="#i-layers"/></svg></span><h3>Solution &amp; enterprise architecture</h3></div>
+            <p>Micro-frontend platforms, Nx monorepos and shared component libraries that let web and mobile teams deliver in parallel at scale.</p>
+            <p class="theme-metric"><b>10M+</b> <span>people use the Sydney Health app</span></p>
+            <ul class="theme-proof"><li>Architected the Sydney Health Provider Finder redesign on an <b>Nx monorepo</b></li><li>Web (Angular 14) and mobile (React Native) teams deliver <b>in parallel</b></li><li>A shared <b>Storybook component library</b> and TypeScript interfaces</li></ul>
+            <div class="theme-foot"><p class="theme-links"><span class="theme-see">Featured in</span><a class="theme-chip" href="#work" data-tab="provider">Provider Finder <span>&rarr;</span></a></p><a class="theme-more" href="#skills" data-sx-tab="arch">Related skills <span aria-hidden="true">&rarr;</span></a></div>
+          </article>
+          <article class="theme-card" id="xm-p-mobile" style="--accent:#0b8bb0;--a:#4fd1e8;--b:#0b8bb0">
+            <div class="theme-top"><span class="theme-icon"><svg class="ic"><use href="#i-mobile"/></svg></span><h3>Mobile platform strategy</h3></div>
+            <p>React Native, Swift and Ionic apps built offline-first, from secure iPad tools for film studios to ship operations at sea.</p>
+            <p class="theme-metric"><b>500+</b> <span>studio executives use C2 Mobile</span></p>
+            <ul class="theme-proof"><li>C2 Mobile rolled out to <b>500+ executives</b> at Sony Pictures, Warner Bros. and Universal</li><li><b>Three offline-first apps</b> that keep ship crews working at sea</li><li>Passport scanning in <b>under 2 seconds</b> at 99%+ accuracy</li></ul>
+            <div class="theme-foot"><p class="theme-links"><span class="theme-see">Featured in</span><a class="theme-chip" href="#work" data-tab="ship">Ship operations <span>&rarr;</span></a><a class="theme-chip" href="#work" data-tab="c2">C2 Mobile <span>&rarr;</span></a></p><a class="theme-more" href="#skills" data-sx-tab="mobile">Related skills <span aria-hidden="true">&rarr;</span></a></div>
+          </article>
+          <article class="theme-card" id="xm-p-ai" style="--accent:#5b5fc7;--a:#a99bff;--b:#5b5fc7">
+            <div class="theme-top"><span class="theme-icon"><svg class="ic"><use href="#i-agent"/></svg></span><h3>Applied AI &amp; agentic engineering</h3></div>
+            <p>LLM-powered AI agent features, agentic code review and test generation, and AI adoption across engineering teams.</p>
+            <p class="theme-metric"><b>3</b> <span>AI coding assistants rolled out across the team</span></p>
+            <ul class="theme-proof"><li><b>GitHub Copilot, Cursor and ChatGPT</b> introduced across the engineering team</li><li>AI agents in <b>code review, test generation</b> and CI/CD automation</li><li>LLM-powered agent features with <b>tool calling, MCP and RAG</b></li></ul>
+            <div class="theme-foot"><p class="theme-links"><span class="theme-see">Featured in</span><a class="theme-chip" href="#work" data-tab="ai">AI-assisted engineering <span>&rarr;</span></a></p><a class="theme-more" href="#skills" data-sx-tab="ai">Related skills <span aria-hidden="true">&rarr;</span></a></div>
+          </article>
+          <article class="theme-card" id="xm-p-sec" style="--accent:#138a63;--a:#4fdc94;--b:#138a63">
+            <div class="theme-top"><span class="theme-icon"><svg class="ic"><use href="#i-shield"/></svg></span><h3>Security &amp; compliance</h3></div>
+            <p>HIPAA, PCI-DSS and GDPR requirements met with strong encryption, certificate pinning and OAuth 2.0/OIDC sign-in.</p>
+            <p class="theme-metric"><b>3</b> <span>compliance standards met: HIPAA, PCI‑DSS and GDPR</span></p>
+            <ul class="theme-proof"><li><b>HIPAA Privacy and Security</b> certified (Anthem)</li><li><b>PCI-DSS and GDPR</b> compliance for ship payments and passenger data</li><li><b>RSA-2048/AES-256-GCM</b> encryption, Keychain storage and TLS certificate pinning</li></ul>
+            <div class="theme-foot"><p class="theme-links"><span class="theme-see">Featured in</span><a class="theme-chip" href="#work" data-tab="provider">Provider Finder <span>&rarr;</span></a><a class="theme-chip" href="#work" data-tab="ship">Ship operations <span>&rarr;</span></a></p><a class="theme-more" href="#skills" data-sx-tab="sec">Related skills <span aria-hidden="true">&rarr;</span></a></div>
+          </article>
+          <article class="theme-card" id="xm-p-lead" style="--accent:#b7791f;--a:#f5c46b;--b:#b7791f">
+            <div class="theme-top"><span class="theme-icon"><svg class="ic"><use href="#i-users"/></svg></span><h3>Engineering leadership</h3></div>
+            <p>Cross-functional teams of up to 12, mentoring for junior developers, and 100% of sprint commitments met over 18 months.</p>
+            <p class="theme-metric"><b>100%</b> <span>of sprint commitments met over 18 months</span></p>
+            <ul class="theme-proof"><li>Cross-functional teams of <b>up to 12</b></li><li>Led <b>8 engineers</b> and mentored <b>3 junior developers</b> on ship operations</li><li>Leads <b>AI adoption</b> across engineering teams</li></ul>
+            <div class="theme-foot"><p class="theme-links"><span class="theme-see">Featured in</span><a class="theme-chip" href="#work" data-tab="provider">Provider Finder <span>&rarr;</span></a><a class="theme-chip" href="#work" data-tab="ship">Ship operations <span>&rarr;</span></a></p><a class="theme-more" href="#experience">See experience <span aria-hidden="true">&rarr;</span></a></div>
+          </article>
+          <article class="theme-card" id="xm-p-devops" style="--accent:#be3a6b;--a:#ff8fbf;--b:#be3a6b">
+            <div class="theme-top"><span class="theme-icon"><svg class="ic"><use href="#i-branch"/></svg></span><h3>Delivery &amp; DevOps</h3></div>
+            <p>CI/CD with quality gates, automated testing and over-the-air updates that cut release time from 4 hours to under 45 minutes.</p>
+            <p class="theme-metric"><b>&lt;45 min</b> <span>release time, down from 4 hours</span></p>
+            <ul class="theme-proof"><li><b>Jenkins</b> pipelines, <b>Fastlane</b> and <b>SonarQube</b> quality gates</li><li><b>85%+ test coverage</b> with Jest and Detox</li><li>Over-the-air updates with <b>CodePush</b> and <b>LaunchDarkly</b> feature flags</li></ul>
+            <div class="theme-foot"><p class="theme-links"><span class="theme-see">Featured in</span><a class="theme-chip" href="#work" data-tab="provider">Provider Finder <span>&rarr;</span></a></p><a class="theme-more" href="#skills" data-sx-tab="cloud">Related skills <span aria-hidden="true">&rarr;</span></a></div>
+          </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- ---------------------- signature projects ---------------------- -->
+      <div id="work" class="projects">
+        <p class="kicker work-kicker">Architecture in action</p>
+        <h3 class="subsection-title">Signature projects</h3>
+        <div class="project-tabs" role="tablist" aria-label="Signature projects">
+          <span class="tab-ink" aria-hidden="true"></span>
+          <button id="tab-provider" class="project-tab" role="tab" aria-selected="true" aria-controls="panel-provider" data-tab="provider">
+            <svg class="tab-icon" aria-hidden="true"><use href="#i-pin"/></svg>
+            <span class="tab-text"><span class="tab-name">Provider Finder</span><span class="tab-meta tab-meta-live">Elevance Health · 2021 – now</span></span>
+          </button>
+          <button id="tab-ship" class="project-tab" role="tab" aria-selected="false" aria-controls="panel-ship" data-tab="ship" tabindex="-1">
+            <svg class="tab-icon" aria-hidden="true"><use href="#i-ship"/></svg>
+            <span class="tab-text"><span class="tab-name">Ship operations</span><span class="tab-meta">Ritz-Carlton Yacht Collection</span></span>
+          </button>
+          <button id="tab-c2" class="project-tab" role="tab" aria-selected="false" aria-controls="panel-c2" data-tab="c2" tabindex="-1">
+            <svg class="tab-icon" aria-hidden="true"><use href="#i-tablet"/></svg>
+            <span class="tab-text"><span class="tab-name">C2 Mobile</span><span class="tab-meta">Sony, Warner Bros., Universal</span></span>
+          </button>
+          <button id="tab-ai" class="project-tab" role="tab" aria-selected="false" aria-controls="panel-ai" data-tab="ai" tabindex="-1">
+            <svg class="tab-icon" aria-hidden="true"><use href="#i-agent"/></svg>
+            <span class="tab-text"><span class="tab-name">AI-assisted engineering</span><span class="tab-meta">UST engineering teams</span></span>
+          </button>
+        </div>
+
+        <!-- Provider Finder -->
+        <section id="panel-provider" class="project-panel is-active" role="tabpanel" aria-labelledby="tab-provider" tabindex="0">
+          <header class="panel-head">
+            <h4 class="panel-title">Sydney Health Provider Finder: one platform for web and mobile</h4>
+            <p class="panel-status status-live">In production, used by 10M+ people</p>
+            <p class="panel-meta">UST · Client: Elevance Health (Anthem) · May 2021 – Present</p>
+          </header>
+          <div class="panel-grid">
+            <div class="panel-story">
+              <h5>The goal</h5>
+              <p>Redesign the Provider Finder module of the Sydney Health app end to end, so that web and mobile teams deliver in parallel on one secure, shared platform for real-time provider search, cost estimates and Google Maps navigation.</p>
+              <h5>How I delivered it</h5>
+              <ol class="steps">
+                <li><b>Micro-frontend platform.</b> Architected the redesign on an Nx monorepo (React Native with Hermes and Angular 14) with a shared Storybook component library.</li>
+                <li><b>Faster screens and features.</b> Added an RTK Query caching layer, atomic-design modules, shared TypeScript interfaces and incremental Nx builds.</li>
+                <li><b>Modern delivery.</b> Jenkins pipelines, Fastlane, SonarQube quality gates, Jest/Detox testing (85%+ coverage) and CodePush OTA updates, with trunk-based development and LaunchDarkly feature flags.</li>
+                <li><b>Security and access by design.</b> HIPAA compliance through Keychain/Keystore encryption, certificate pinning, PHI masking and OAuth 2.0/OIDC (Ping Identity), plus WCAG 2.1 AA accessibility.</li>
+              </ol>
+            </div>
+            <div class="panel-results">
+              <figure class="diagram">
+                <svg viewBox="0 0 480 236" class="dg" role="img" aria-label="Diagram: a shared Storybook component library feeds three micro-frontend modules, which a shell app composes for web (Angular 14) and mobile (React Native with Hermes).">
+                  <defs><marker id="arr-a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 8 4 0 8z" class="dg-arrow"/></marker></defs>
+                  <rect x="40" y="10" width="170" height="34" rx="17" class="dg-out"/><text x="125" y="32" class="dg-t">Web · Angular 14</text>
+                  <rect x="250" y="10" width="200" height="34" rx="17" class="dg-out"/><text x="350" y="32" class="dg-t">Mobile · React Native + Hermes</text>
+                  <rect x="150" y="70" width="180" height="38" rx="9" class="dg-box dg-strong"/><text x="240" y="94" class="dg-t dg-w">Micro-frontend shell</text>
+                  <rect x="20" y="134" width="134" height="38" rx="9" class="dg-box"/><text x="87" y="158" class="dg-t">Provider search</text>
+                  <rect x="173" y="134" width="134" height="38" rx="9" class="dg-box"/><text x="240" y="158" class="dg-t">Cost estimates</text>
+                  <rect x="326" y="134" width="134" height="38" rx="9" class="dg-box"/><text x="393" y="158" class="dg-t">Maps &amp; navigation</text>
+                  <rect x="20" y="194" width="440" height="34" rx="9" class="dg-lib"/><text x="240" y="216" class="dg-t">Shared Storybook component library · shared TypeScript interfaces</text>
+                  <path id="pa1" d="M87 194V172" class="dg-link"/><path id="pa2" d="M240 194V172" class="dg-link"/><path id="pa3" d="M393 194V172" class="dg-link"/>
+                  <path id="pa4" d="M87 134V121H200V108" class="dg-link"/><path id="pa5" d="M240 134V108" class="dg-link"/><path id="pa6" d="M393 134V121H280V108" class="dg-link"/>
+                  <path id="pa7" d="M200 70V57H125V44" class="dg-link" marker-end="url(#arr-a)"/><path id="pa8" d="M280 70V57H350V44" class="dg-link" marker-end="url(#arr-a)"/>
+                  <circle r="3.6" class="dg-dot"><animateMotion dur="1.4s" repeatCount="indefinite"><mpath href="#pa1"/></animateMotion></circle>
+                  <circle r="3.6" class="dg-dot"><animateMotion dur="1.4s" begin="0.45s" repeatCount="indefinite"><mpath href="#pa2"/></animateMotion></circle>
+                  <circle r="3.6" class="dg-dot"><animateMotion dur="1.4s" begin="0.9s" repeatCount="indefinite"><mpath href="#pa3"/></animateMotion></circle>
+                  <circle r="3.6" class="dg-dot"><animateMotion dur="2s" begin="0.2s" repeatCount="indefinite"><mpath href="#pa4"/></animateMotion></circle>
+                  <circle r="3.6" class="dg-dot"><animateMotion dur="1.4s" begin="0.7s" repeatCount="indefinite"><mpath href="#pa5"/></animateMotion></circle>
+                  <circle r="3.6" class="dg-dot"><animateMotion dur="2s" begin="1.1s" repeatCount="indefinite"><mpath href="#pa6"/></animateMotion></circle>
+                  <circle r="3.6" class="dg-dot dg-dot-out"><animateMotion dur="1.8s" repeatCount="indefinite"><mpath href="#pa7"/></animateMotion></circle>
+                  <circle r="3.6" class="dg-dot dg-dot-out"><animateMotion dur="1.8s" begin="0.9s" repeatCount="indefinite"><mpath href="#pa8"/></animateMotion></circle>
+                </svg>
+                <figcaption>One shared component library feeds every module; the shell composes them for web and mobile.</figcaption>
+              </figure>
+              <figure class="chart">
+                <figcaption>Release time</figcaption>
+                <div class="chart-row"><span class="chart-label">Before</span><span class="chart-track"><span class="chart-fill" style="--v:240;--max:240"></span></span><span class="chart-value">4 h</span></div>
+                <div class="chart-row is-ours"><span class="chart-label">After CI/CD modernization</span><span class="chart-track"><span class="chart-fill" style="--v:45;--max:240"></span></span><span class="chart-value">&lt;45 m</span></div>
+              </figure>
+              <figure class="chart">
+                <figcaption>Measured improvements</figcaption>
+                <div class="chart-row is-ours"><span class="chart-label">Render latency reduced</span><span class="chart-track"><span class="chart-fill" style="--v:28;--max:50"></span></span><span class="chart-value">28%</span></div>
+                <div class="chart-row is-ours"><span class="chart-label">Feature cycle time reduced</span><span class="chart-track"><span class="chart-fill" style="--v:35;--max:50"></span></span><span class="chart-value">~35%</span></div>
+                <div class="chart-row is-ours"><span class="chart-label">Defects reduced</span><span class="chart-track"><span class="chart-fill" style="--v:40;--max:50"></span></span><span class="chart-value">40%</span></div>
+              </figure>
+              <ul class="facts">
+                <li><b>12-person</b>cross-functional team</li>
+                <li><b>6</b>major releases</li>
+                <li><b>100%</b>of sprint commitments met over 18 months</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- Ship operations -->
+        <section id="panel-ship" class="project-panel" role="tabpanel" aria-labelledby="tab-ship" tabindex="0">
+          <header class="panel-head">
+            <h4 class="panel-title">Ship operations apps for The Ritz-Carlton Yacht Collection</h4>
+            <p class="panel-status status-live">Three mission-critical apps, built offline-first</p>
+            <p class="panel-meta">IBS Software · Solution Architect · Apr 2019 – May 2021</p>
+          </header>
+          <div class="panel-grid">
+            <div class="panel-story">
+              <h5>The goal</h5>
+              <p>Give ship crews three mission-critical apps that keep working at sea, protect payment and passenger data, and make passenger check-in fast.</p>
+              <h5>How I delivered it</h5>
+              <ol class="steps">
+                <li><b>Three apps, offline-first.</b> Point of Sale (React Native, Redux Toolkit), iCheck-In (Swift, UIKit, Core Data) and Gangway/Muster-In (Ionic, Angular, Capacitor), each with Core Data/SQLite persistence and background sync.</li>
+                <li><b>Fast passport check-in.</b> An MRZ passport scanner (Apple Vision, Core ML OCR) that reads passports in under 2 seconds at 99%+ accuracy, integrated with the ship’s property management system over WebSockets.</li>
+                <li><b>Payment and privacy.</b> PCI-DSS and GDPR compliance through hybrid RSA-2048/AES-256-GCM encryption, secure key storage in Keychain Services and TLS certificate pinning.</li>
+                <li><b>Team and code quality.</b> Led 8 engineers and mentored 3 junior developers; MVVM with Combine, Swinject and Coordinator on iOS; lazy loading and code splitting in Angular.</li>
+              </ol>
+            </div>
+            <div class="panel-results">
+              <figure class="diagram">
+                <svg viewBox="0 0 480 236" class="dg" role="img" aria-label="Diagram: Point of Sale, iCheck-In and Gangway apps write to an on-device store and sync in the background with the ship's property management system over WebSockets; an MRZ passport scanner feeds iCheck-In.">
+                  <defs><marker id="arr-b" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 8 4 0 8z" class="dg-arrow"/></marker></defs>
+                  <rect x="12" y="18" width="128" height="50" rx="9" class="dg-box"/><text x="76" y="40" class="dg-t">Point of Sale</text><text x="76" y="56" class="dg-s">React Native</text>
+                  <rect x="12" y="93" width="128" height="50" rx="9" class="dg-box dg-strong"/><text x="76" y="115" class="dg-t dg-w">iCheck-In</text><text x="76" y="131" class="dg-s dg-w2">Swift · Core Data</text>
+                  <rect x="12" y="168" width="128" height="50" rx="9" class="dg-box"/><text x="76" y="190" class="dg-t">Gangway / Muster-In</text><text x="76" y="206" class="dg-s">Ionic · Capacitor</text>
+                  <path d="M184 92v52c0 7 22 12 50 12s50-5 50-12V92" class="dg-db"/><ellipse cx="234" cy="92" rx="50" ry="12" class="dg-db"/>
+                  <text x="234" y="124" class="dg-t">On-device store</text><text x="234" y="140" class="dg-s">Core Data / SQLite</text>
+                  <rect x="330" y="96" width="138" height="54" rx="9" class="dg-lib"/><text x="399" y="119" class="dg-t">Ship property</text><text x="399" y="136" class="dg-t">management system</text>
+                  <text x="399" y="170" class="dg-s">over WebSockets,</text><text x="399" y="184" class="dg-s">with background sync</text>
+                  <rect x="330" y="18" width="138" height="50" rx="9" class="dg-box"/><text x="399" y="40" class="dg-t">MRZ passport scan</text><text x="399" y="56" class="dg-s">in iCheck-In · &lt;2 s</text>
+                  <rect x="352" y="62" width="94" height="2.5" rx="1" class="dg-scan"/>
+                  <path id="pb1" d="M140 43H162V104H184" class="dg-link"/><path id="pb2" d="M140 118H184" class="dg-link"/><path id="pb3" d="M140 193H162V132H184" class="dg-link"/>
+                  <path id="pb4" d="M284 123H330" class="dg-link" marker-end="url(#arr-b)"/>
+                  <g class="dg-sea"><path d="M198 200c8-6 16-6 24 0s16 6 24 0 16-6 24 0" /><text x="234" y="224" class="dg-s">keeps working at sea</text></g>
+                  <circle r="3.6" class="dg-dot"><animateMotion dur="1.8s" repeatCount="indefinite"><mpath href="#pb1"/></animateMotion></circle>
+                  <circle r="3.6" class="dg-dot"><animateMotion dur="1.3s" begin="0.4s" repeatCount="indefinite"><mpath href="#pb2"/></animateMotion></circle>
+                  <circle r="3.6" class="dg-dot"><animateMotion dur="1.8s" begin="0.9s" repeatCount="indefinite"><mpath href="#pb3"/></animateMotion></circle>
+                  <circle r="3.6" class="dg-dot dg-dot-green"><animateMotion dur="1.2s" begin="0.3s" repeatCount="indefinite"><mpath href="#pb4"/></animateMotion></circle>
+                </svg>
+                <figcaption>Each app writes locally first and syncs in the background, so work continues at sea.</figcaption>
+              </figure>
+              <figure class="chart">
+                <figcaption>Measured improvements</figcaption>
+                <div class="chart-row is-ours"><span class="chart-label">Check-in time reduced</span><span class="chart-track"><span class="chart-fill" style="--v:60;--max:70"></span></span><span class="chart-value">~60%</span></div>
+                <div class="chart-row is-ours"><span class="chart-label">Angular bundle size reduced</span><span class="chart-track"><span class="chart-fill" style="--v:40;--max:70"></span></span><span class="chart-value">40%</span></div>
+              </figure>
+              <ul class="facts">
+                <li><b>&lt; 2 s</b>to read a passport</li>
+                <li><b>99%+</b>passport scan accuracy</li>
+                <li><b>8</b>engineers led, 3 juniors mentored</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- C2 Mobile -->
+        <section id="panel-c2" class="project-panel" role="tabpanel" aria-labelledby="tab-c2" tabindex="0">
+          <header class="panel-head">
+            <h4 class="panel-title">C2 Mobile: secure script review for film studios</h4>
+            <p class="panel-status status-live">Rolled out to 500+ executives at 3 studios</p>
+            <p class="panel-meta">UST · Clients: Sony Pictures, Warner Bros., Universal · May 2016 – Apr 2019</p>
+          </header>
+          <div class="panel-grid">
+            <div class="panel-story">
+              <h5>The goal</h5>
+              <p>Give studio executives a secure iPad app to track and annotate scripts, with offline access, multi-level approvals and protection for DRM content.</p>
+              <h5>How I delivered it</h5>
+              <ol class="steps">
+                <li><b>C2 Mobile v1 and v2.</b> Built with Ionic 3/Cordova, Swift and Objective-C, using a WKWebView JavaScript bridge, SQLite offline caching and multi-level Integrity approvals.</li>
+                <li><b>An in-house PDF SDK.</b> PDFKit and Core Graphics, with markup, freehand drawing, highlighting, stamps, digital signatures and undo/redo, replacing third-party licensing.</li>
+                <li><b>Secure rollout.</b> Delivered through MDM with silent over-the-air updates, AES-256 encryption and jailbreak detection for DRM content.</li>
+                <li><b>Faster reviews.</b> APNs silent push and token refresh cut document review turnaround by 25%.</li>
+              </ol>
+            </div>
+            <div class="panel-results">
+              <figure class="diagram">
+                <svg viewBox="0 0 480 236" class="dg dg-ipad" role="img" aria-label="Illustration: a script page on an iPad being annotated with freehand markup, a highlight and an approval stamp.">
+                  <rect x="150" y="8" width="180" height="220" rx="16" class="dg-device"/>
+                  <rect x="162" y="22" width="156" height="192" rx="6" class="dg-page"/>
+                  <text x="240" y="44" class="dg-t">INT. STUDIO – DAY</text>
+                  <rect x="176" y="56" width="128" height="5" rx="2.5" class="dg-ln"/><rect x="176" y="68" width="112" height="5" rx="2.5" class="dg-ln"/>
+                  <rect x="174" y="78" width="120" height="11" rx="3" class="dg-hl"/>
+                  <rect x="176" y="81" width="116" height="5" rx="2.5" class="dg-ln"/>
+                  <rect x="176" y="96" width="124" height="5" rx="2.5" class="dg-ln"/><rect x="176" y="108" width="96" height="5" rx="2.5" class="dg-ln"/>
+                  <rect x="176" y="126" width="128" height="5" rx="2.5" class="dg-ln"/><rect x="176" y="138" width="104" height="5" rx="2.5" class="dg-ln"/>
+                  <path d="M180 160c10-10 18 8 28-2s16-6 22 2 14 0 20-6" class="dg-pen"/>
+                  <g class="dg-stamp"><rect x="232" y="172" width="78" height="26" rx="4"/><text x="271" y="190">APPROVED</text></g>
+                  <g class="dg-lock"><rect x="306" y="2" width="44" height="22" rx="11"/><text x="328" y="17">AES-256</text></g>
+                  <g class="dg-callouts">
+                    <rect x="8" y="36" width="122" height="26" rx="13" class="dg-out"/><text x="69" y="53" class="dg-s2">Freehand markup</text>
+                    <rect x="8" y="76" width="122" height="26" rx="13" class="dg-out"/><text x="69" y="93" class="dg-s2">Highlighting</text>
+                    <rect x="8" y="116" width="122" height="26" rx="13" class="dg-out"/><text x="69" y="133" class="dg-s2">Stamps</text>
+                    <rect x="8" y="156" width="122" height="26" rx="13" class="dg-out"/><text x="69" y="173" class="dg-s2">Digital signatures</text>
+                    <rect x="350" y="56" width="122" height="26" rx="13" class="dg-out"/><text x="411" y="73" class="dg-s2">Offline (SQLite)</text>
+                    <rect x="350" y="96" width="122" height="26" rx="13" class="dg-out"/><text x="411" y="113" class="dg-s2">Integrity approvals</text>
+                    <rect x="350" y="136" width="122" height="26" rx="13" class="dg-out"/><text x="411" y="153" class="dg-s2">MDM rollout</text>
+                  </g>
+                </svg>
+                <figcaption>An in-house PDF annotation SDK built on PDFKit and Core Graphics.</figcaption>
+              </figure>
+              <figure class="chart">
+                <figcaption>Document review turnaround (relative)</figcaption>
+                <div class="chart-row"><span class="chart-label">Before</span><span class="chart-track"><span class="chart-fill" style="--v:100;--max:100"></span></span><span class="chart-value">100%</span></div>
+                <div class="chart-row is-ours"><span class="chart-label">With silent push and token refresh</span><span class="chart-track"><span class="chart-fill" style="--v:75;--max:100"></span></span><span class="chart-value">75%</span></div>
+              </figure>
+              <ul class="facts">
+                <li><b>500+</b>executives at 3 studios</li>
+                <li><b>$50K+</b>a year saved on third-party licensing</li>
+                <li><b>25%</b>faster document review</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- AI-assisted engineering -->
+        <section id="panel-ai" class="project-panel" role="tabpanel" aria-labelledby="tab-ai" tabindex="0">
+          <header class="panel-head">
+            <h4 class="panel-title">AI-assisted engineering: from coding assistants to agentic workflows</h4>
+            <p class="panel-status status-live">In use across the engineering team</p>
+            <p class="panel-meta">UST · Client: Elevance Health (Anthem) · Current</p>
+          </header>
+          <div class="panel-grid">
+            <div class="panel-story">
+              <h5>The goal</h5>
+              <p>Raise delivery speed and software quality by making AI part of how the team writes, reviews, tests and ships code, and by building AI agent features into products.</p>
+              <h5>How I delivered it</h5>
+              <ol class="steps">
+                <li><b>AI coding assistants.</b> Introduced GitHub Copilot, Cursor and ChatGPT across the engineering team.</li>
+                <li><b>Agentic workflows.</b> Brought AI agents into code review, test generation and CI/CD automation.</li>
+                <li><b>AI agent features.</b> Builds LLM-powered agent features with tool calling, the Model Context Protocol (MCP), retrieval-augmented generation (RAG), and evaluation and guardrails.</li>
+                <li><b>Adoption and enablement.</b> Leads AI adoption across engineering teams, backed by certifications in AI-assisted development.</li>
+              </ol>
+            </div>
+            <div class="panel-results">
+              <figure class="diagram">
+                <svg viewBox="0 0 480 236" class="dg" role="img" aria-label="Diagram: an AI agent at the centre connects to code review, test generation, CI/CD automation and LLM agent features.">
+                  <ellipse id="pd-ring" cx="240" cy="118" rx="178" ry="86" class="dg-ring"/>
+                  <circle r="5" class="dg-dot dg-dot-green"><animateMotion dur="6s" repeatCount="indefinite" path="M240 32 A178 86 0 1 1 239.9 32"/></circle>
+                  <path d="M240 118V44M240 118H96M240 118H384M240 118V192" class="dg-link dg-dash"/>
+                  <circle cx="240" cy="118" r="40" class="dg-core"/>
+                  <use href="#i-agent" x="225" y="94" width="30" height="30" class="dg-core-ic"/>
+                  <text x="240" y="141" class="dg-s dg-w">AI agents</text>
+                  <rect x="170" y="18" width="140" height="34" rx="17" class="dg-box"/><text x="240" y="40" class="dg-t">Code review</text>
+                  <rect x="20" y="101" width="140" height="34" rx="17" class="dg-box"/><text x="90" y="123" class="dg-t">Test generation</text>
+                  <rect x="320" y="101" width="140" height="34" rx="17" class="dg-box"/><text x="390" y="123" class="dg-t">CI/CD automation</text>
+                  <rect x="160" y="184" width="160" height="34" rx="17" class="dg-box"/><text x="240" y="206" class="dg-t">LLM agent features</text>
+                  <circle r="3.4" class="dg-dot"><animateMotion dur="1.2s" repeatCount="indefinite" path="M240 98V52"/></circle>
+                  <circle r="3.4" class="dg-dot"><animateMotion dur="1.2s" begin="0.3s" repeatCount="indefinite" path="M200 118H160"/></circle>
+                  <circle r="3.4" class="dg-dot"><animateMotion dur="1.2s" begin="0.6s" repeatCount="indefinite" path="M280 118H320"/></circle>
+                  <circle r="3.4" class="dg-dot"><animateMotion dur="1.2s" begin="0.9s" repeatCount="indefinite" path="M240 158V184"/></circle>
+                </svg>
+                <figcaption>Agents work alongside the team across review, testing, delivery and product features.</figcaption>
+              </figure>
+              <div class="toolkit">
+                <p class="toolkit-k">Assistants</p>
+                <ul class="tags"><li>GitHub Copilot</li><li>Cursor</li><li>ChatGPT</li><li>Claude Code</li></ul>
+                <p class="toolkit-k">Models and agent tooling</p>
+                <ul class="tags"><li>Claude (Anthropic API)</li><li>OpenAI GPT</li><li>Azure OpenAI</li><li>Amazon Bedrock</li><li>MCP</li><li>RAG with vector search</li><li>LangChain</li><li>LangGraph</li></ul>
+              </div>
+              <ul class="facts">
+                <li><b>3</b>AI coding assistants introduced team-wide</li>
+                <li><b>3</b>agentic workflows: review, tests, CI/CD</li>
+                <li><b>2</b>certifications in AI-assisted development</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================== experience ========================== -->
+  <section id="experience" class="section section-tint" aria-labelledby="experience-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="experience-title" class="section-title">Experience</h2>
+        <p class="section-note">Architecture, leadership and hands-on engineering since 2011</p>
+      </div>
+      <div class="xp-filters" role="group" aria-label="Filter roles">
+        <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">All <span>5</span></button>
+        <button class="chip" type="button" data-filter="architecture" aria-pressed="false">Architecture <span>2</span></button>
+        <button class="chip" type="button" data-filter="engineering" aria-pressed="false">Engineering <span>3</span></button>
+        <button class="xp-all" type="button" aria-pressed="false"><span class="xp-all-open">Expand all</span><span class="xp-all-close">Collapse all</span></button>
+      </div>
+      <ol class="xp-list">
+        <li class="xp" data-kind="architecture">
+          <p class="xp-when">May 2021 – Present<span class="xp-now">Current</span></p>
+          <span class="xp-node" aria-hidden="true"><svg><use href="#i-layers"/></svg></span>
+          <article class="xp-card">
+            <header class="xp-head">
+              <span class="xp-logo has-img" aria-hidden="true"><img src="assets/img/logos/ust.svg" alt="" width="34" height="34"></span>
+              <div class="xp-heading">
+                <h3 class="xp-title">Software Architect I</h3>
+                <p class="xp-org">UST (US Technology International) · Client: Elevance Health (Anthem)</p>
+                <p class="xp-loc">Richmond, VA</p>
+              </div>
+              <span class="xp-type">Architecture</span>
+            </header>
+            <p class="xp-sum">Leads architecture for Elevance Health’s Sydney Health Provider Finder, used by <strong>10M+ people</strong>, and the engineering team’s adoption of AI agents.</p>
+            <ul class="tags xp-tags"><li>React Native</li><li>Angular 14</li><li>Nx monorepo</li><li>Storybook</li><li>RTK Query</li><li>Jenkins</li><li>SonarQube</li><li>LaunchDarkly</li><li>AI agents</li></ul>
+            <details class="xp-more">
+              <summary class="xp-toggle"><span class="xp-toggle-open">Show details</span><span class="xp-toggle-close">Hide details</span><span class="xp-count">6 key achievements</span><svg class="xp-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+              <ul class="xp-points">
+                <li>Architected the end-to-end redesign of the Provider Finder module in the Sydney Health app, used by <strong>10M+ people</strong>: a micro-frontend platform on an Nx monorepo (React Native with Hermes and Angular 14) with a shared Storybook component library, powering real-time provider search, cost estimates and Google Maps navigation.</li>
+                <li>Directed a <strong>12-person</strong> cross-functional team through <strong>6 major releases</strong>, meeting <strong>100% of sprint commitments</strong> over 18 months with trunk-based development and LaunchDarkly feature flags.</li>
+                <li>Led AI adoption for the engineering team, introducing AI coding assistants (GitHub Copilot, Cursor, ChatGPT) and agentic workflows for code review, test generation and CI/CD automation.</li>
+                <li>Cut render latency by <strong>28%</strong> with an RTK Query caching layer and reduced feature cycle time by <strong>about 35%</strong> with atomic-design modules, shared TypeScript interfaces and incremental Nx builds for parallel web and mobile delivery.</li>
+                <li>Modernized CI/CD with Jenkins pipelines, Fastlane, SonarQube quality gates, Jest/Detox testing (<strong>85%+ coverage</strong>) and CodePush OTA updates, cutting release time from <strong>4 hours to under 45 minutes</strong> and defects by <strong>40%</strong>.</li>
+                <li>Enforced HIPAA compliance via Keychain/Keystore encryption, certificate pinning, PHI masking and OAuth 2.0/OIDC (Ping Identity); delivered WCAG 2.1 AA accessibility, Universal Links, FCM push and Adobe Analytics.</li>
+              </ul>
+            </details>
+          </article>
+        </li>
+        <li class="xp" data-kind="architecture">
+          <p class="xp-when">Apr 2019 – May 2021</p>
+          <span class="xp-node" aria-hidden="true"><svg><use href="#i-ship"/></svg></span>
+          <article class="xp-card">
+            <header class="xp-head">
+              <span class="xp-logo" data-logo="ibs" aria-hidden="true"><span class="xp-mono">IBS</span></span>
+              <div class="xp-heading">
+                <h3 class="xp-title">Solution Architect</h3>
+                <p class="xp-org">IBS Software Pvt Ltd · Client: The Ritz-Carlton Yacht Collection</p>
+                <p class="xp-loc">Trivandrum, India</p>
+              </div>
+              <span class="xp-type">Architecture</span>
+            </header>
+            <p class="xp-sum">Designed <strong>3 offline-first apps</strong> for ship operations, including a passport scanner that cut check-in time by <strong>about 60%</strong>, with PCI-DSS and GDPR compliance.</p>
+            <ul class="tags xp-tags"><li>React Native</li><li>Swift</li><li>Ionic</li><li>Angular</li><li>Core Data</li><li>WebSockets</li><li>Apple Vision</li><li>Core ML</li></ul>
+            <details class="xp-more">
+              <summary class="xp-toggle"><span class="xp-toggle-open">Show details</span><span class="xp-toggle-close">Hide details</span><span class="xp-count">4 key achievements</span><svg class="xp-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+              <ul class="xp-points">
+                <li>Designed and delivered <strong>3 mission-critical apps</strong> for ship operations: Point of Sale (React Native, Redux Toolkit), iCheck-In (Swift, UIKit, Core Data) and Gangway/Muster-In (Ionic, Angular, Capacitor), each built offline-first with Core Data/SQLite persistence and background sync for use at sea.</li>
+                <li>Built an MRZ passport scanner (Apple Vision, Core ML OCR) that reads passports in <strong>under 2 seconds</strong> at <strong>99%+ accuracy</strong>, cutting check-in time by <strong>about 60%</strong>; integrated the ship’s property management system over WebSockets.</li>
+                <li>Achieved <strong>PCI-DSS and GDPR compliance</strong> for payment and passenger data through hybrid RSA-2048/AES-256-GCM encryption, secure key storage in Keychain Services and TLS certificate pinning.</li>
+                <li>Led <strong>8 engineers</strong> across Swift, Ionic, Angular and React Native and mentored 3 junior developers; implemented MVVM with Combine, Swinject and Coordinator on iOS, and cut Angular bundles by <strong>40%</strong> via lazy loading and code splitting.</li>
+              </ul>
+            </details>
+          </article>
+        </li>
+        <li class="xp" data-kind="engineering">
+          <p class="xp-when">May 2016 – Apr 2019</p>
+          <span class="xp-node" aria-hidden="true"><svg><use href="#i-tablet"/></svg></span>
+          <article class="xp-card">
+            <header class="xp-head">
+              <span class="xp-logo has-img" aria-hidden="true"><img src="assets/img/logos/ust.svg" alt="" width="34" height="34"></span>
+              <div class="xp-heading">
+                <h3 class="xp-title">Senior Software Engineer</h3>
+                <p class="xp-org">UST (US Technology International) · Clients: Sony Pictures, Warner Bros., Universal</p>
+                <p class="xp-loc">Trivandrum, India</p>
+              </div>
+              <span class="xp-type xp-type-eng">Engineering</span>
+            </header>
+            <p class="xp-sum">Built C2 Mobile, a secure iPad app for script review used by <strong>500+ executives at 3 studios</strong>, and an in-house PDF annotation SDK.</p>
+            <ul class="tags xp-tags"><li>Ionic 3 / Cordova</li><li>Swift</li><li>Objective-C</li><li>PDFKit</li><li>Core Graphics</li><li>SQLite</li><li>MDM</li></ul>
+            <details class="xp-more">
+              <summary class="xp-toggle"><span class="xp-toggle-open">Show details</span><span class="xp-toggle-close">Hide details</span><span class="xp-count">3 key achievements</span><svg class="xp-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+              <ul class="xp-points">
+                <li>Developed C2 Mobile v1 and v2 (Ionic 3/Cordova, Swift, Objective-C), a secure iPad app for studio script tracking and annotation, with a WKWebView JavaScript bridge, SQLite offline caching and multi-level Integrity approvals.</li>
+                <li>Built an in-house PDF annotation SDK (PDFKit, Core Graphics) with markup, freehand drawing, highlighting, stamps, digital signatures and undo/redo, eliminating <strong>$50K+ a year</strong> in third-party licensing.</li>
+                <li>Rolled the app out to <strong>500+ executives at 3 studios</strong> via MDM with silent over-the-air updates, AES-256 encryption and jailbreak detection for DRM content; APNs silent push and token refresh cut document review turnaround by <strong>25%</strong>.</li>
+              </ul>
+            </details>
+          </article>
+        </li>
+        <li class="xp" data-kind="engineering">
+          <p class="xp-when">Nov 2013 – May 2016</p>
+          <span class="xp-node" aria-hidden="true"><svg><use href="#i-mobile"/></svg></span>
+          <article class="xp-card">
+            <header class="xp-head">
+              <span class="xp-logo" data-logo="intellipattern" aria-hidden="true"><span class="xp-mono">IP</span></span>
+              <div class="xp-heading">
+                <h3 class="xp-title">Senior Software Engineer</h3>
+                <p class="xp-org">Intellipattern Software Solutions Pvt Ltd</p>
+                <p class="xp-loc">Kochi, India</p>
+              </div>
+              <span class="xp-type xp-type-eng">Engineering</span>
+            </header>
+            <p class="xp-sum">Shipped <strong>4 native iOS apps</strong> to the App Store (IMACC Clear Claim, Tutel, Tocolif, Astrotantrik) and built an offline-first Core Data sync engine with background queues and conflict resolution.</p>
+            <ul class="tags xp-tags"><li>Native iOS</li><li>Core Data</li><li>Offline-first sync</li><li>App Store</li></ul>
+          </article>
+        </li>
+        <li class="xp" data-kind="engineering">
+          <p class="xp-when">Dec 2011 – Oct 2013</p>
+          <span class="xp-node" aria-hidden="true"><svg><use href="#i-code"/></svg></span>
+          <article class="xp-card">
+            <header class="xp-head">
+              <span class="xp-logo" data-logo="orion" aria-hidden="true"><span class="xp-mono">OIS</span></span>
+              <div class="xp-heading">
+                <h3 class="xp-title">Software Developer</h3>
+                <p class="xp-org">Orion India Systems Pvt Ltd · Client: KPMG</p>
+                <p class="xp-loc">Kochi, India</p>
+              </div>
+              <span class="xp-type xp-type-eng">Engineering</span>
+            </header>
+            <p class="xp-sum">Built the Alex Mobile and eReader hybrid iOS/HTML5 apps with offline Office and PDF rendering, an LRU-cached download manager and REST delta sync, reaching <strong>99.5% offline uptime</strong> for 200+ consultants.</p>
+            <ul class="tags xp-tags"><li>iOS</li><li>HTML5</li><li>Hybrid apps</li><li>REST</li><li>Offline-first</li></ul>
+          </article>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============================ skills ============================ -->
+  <section id="skills" class="section" aria-labelledby="skills-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="skills-title" class="section-title">Technical skills</h2>
+        <p class="section-note">78 platforms, tools and practices · pick a skill to see where I used it</p>
+      </div>
+      <div class="sx">
+        <div class="sx-tools">
+          <label class="sx-search">
+            <svg class="ic" aria-hidden="true"><use href="#i-search"/></svg>
+            <input type="search" placeholder="Search skills, e.g. React Native, HIPAA, Claude" aria-label="Search skills" autocomplete="off" spellcheck="false">
+            <kbd aria-hidden="true">/</kbd>
+          </label>
+          <p class="sx-status" aria-live="polite"></p>
+          <p class="sx-legend"><i aria-hidden="true"></i>Used in a project on this site</p>
+        </div>
+        <div class="sx-rail" role="tablist" aria-orientation="vertical" aria-label="Skill categories">
+          <button class="sx-tab is-active" type="button" role="tab" id="sx-t-mobile" aria-controls="sx-p-mobile" aria-selected="true" tabindex="0" style="--accent:#0b8bb0">
+            <span class="sx-tab-ic"><svg class="ic"><use href="#i-mobile"/></svg></span><span class="sx-tab-name">Mobile</span><span class="sx-tab-n" data-n="9">9</span>
+          </button>
+          <button class="sx-tab" type="button" role="tab" id="sx-t-arch" aria-controls="sx-p-arch" aria-selected="false" tabindex="-1" style="--accent:#1e6fd0">
+            <span class="sx-tab-ic"><svg class="ic"><use href="#i-layers"/></svg></span><span class="sx-tab-name">Architecture</span><span class="sx-tab-n" data-n="9">9</span>
+          </button>
+          <button class="sx-tab" type="button" role="tab" id="sx-t-ai" aria-controls="sx-p-ai" aria-selected="false" tabindex="-1" style="--accent:#5b5fc7">
+            <span class="sx-tab-ic"><svg class="ic"><use href="#i-agent"/></svg></span><span class="sx-tab-name">AI models &amp; agents</span><span class="sx-tab-n" data-n="11">11</span>
+          </button>
+          <button class="sx-tab" type="button" role="tab" id="sx-t-aitools" aria-controls="sx-p-aitools" aria-selected="false" tabindex="-1" style="--accent:#be3a6b">
+            <span class="sx-tab-ic"><svg class="ic"><use href="#i-spark"/></svg></span><span class="sx-tab-name">AI developer tools</span><span class="sx-tab-n" data-n="6">6</span>
+          </button>
+          <button class="sx-tab" type="button" role="tab" id="sx-t-lang" aria-controls="sx-p-lang" aria-selected="false" tabindex="-1" style="--accent:#1e4f91">
+            <span class="sx-tab-ic"><svg class="ic"><use href="#i-braces"/></svg></span><span class="sx-tab-name">Languages &amp; web</span><span class="sx-tab-n" data-n="9">9</span>
+          </button>
+          <button class="sx-tab" type="button" role="tab" id="sx-t-state" aria-controls="sx-p-state" aria-selected="false" tabindex="-1" style="--accent:#0b8bb0">
+            <span class="sx-tab-ic"><svg class="ic"><use href="#i-cycle"/></svg></span><span class="sx-tab-name">State &amp; APIs</span><span class="sx-tab-n" data-n="8">8</span>
+          </button>
+          <button class="sx-tab" type="button" role="tab" id="sx-t-test" aria-controls="sx-p-test" aria-selected="false" tabindex="-1" style="--accent:#b7791f">
+            <span class="sx-tab-ic"><svg class="ic"><use href="#i-flask"/></svg></span><span class="sx-tab-name">Testing &amp; quality</span><span class="sx-tab-n" data-n="7">7</span>
+          </button>
+          <button class="sx-tab" type="button" role="tab" id="sx-t-cloud" aria-controls="sx-p-cloud" aria-selected="false" tabindex="-1" style="--accent:#1e6fd0">
+            <span class="sx-tab-ic"><svg class="ic"><use href="#i-cloud"/></svg></span><span class="sx-tab-name">Cloud &amp; DevOps</span><span class="sx-tab-n" data-n="11">11</span>
+          </button>
+          <button class="sx-tab" type="button" role="tab" id="sx-t-sec" aria-controls="sx-p-sec" aria-selected="false" tabindex="-1" style="--accent:#138a63">
+            <span class="sx-tab-ic"><svg class="ic"><use href="#i-shield"/></svg></span><span class="sx-tab-name">Security &amp; compliance</span><span class="sx-tab-n" data-n="8">8</span>
+          </button>
+        </div>
+        <div class="sx-main">
+          <section class="sx-panel is-active" id="sx-p-mobile" role="tabpanel" aria-labelledby="sx-t-mobile" data-name="Mobile" style="--accent:#0b8bb0">
+            <header class="sx-head">
+              <span class="sx-icon"><svg class="ic"><use href="#i-mobile"/></svg></span>
+              <div class="sx-head-text"><h3>Mobile</h3><p class="sx-sum">Architects and builds cross-platform and native iOS apps, from a health app used by <strong>10M+ people</strong> to offline-first apps used at sea.</p></div>
+              <p class="sx-stat"><b>9</b> skills<span><b>5</b> shown in projects</span></p>
+            </header>
+            <ul class="sx-chips">
+              <li style="--i:0"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="P S" data-alias="rn react native ios android cross-platform">React Native New Architecture (Fabric, TurboModules, Hermes)</button></li>
+              <li style="--i:1"><button class="sx-chip" type="button" aria-pressed="false" data-alias="ios apple swift">SwiftUI</button></li>
+              <li style="--i:2"><button class="sx-chip" type="button" aria-pressed="false" data-alias="ios async await swift">Swift Concurrency</button></li>
+              <li style="--i:3"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="S" data-alias="ios apple">UIKit</button></li>
+              <li style="--i:4"><button class="sx-chip" type="button" aria-pressed="false" data-alias="android kotlin">Jetpack Compose</button></li>
+              <li style="--i:5"><button class="sx-chip" type="button" aria-pressed="false" data-alias="dart cross-platform android ios">Flutter</button></li>
+              <li style="--i:6"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="S C" data-alias="hybrid cordova angular">Ionic/Capacitor</button></li>
+              <li style="--i:7"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="S" data-alias="ios ocr camera passport">Apple Vision</button></li>
+              <li style="--i:8"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="S" data-alias="ios ml machine learning ocr">Core ML</button></li>
+            </ul>
+          </section>
+          <section class="sx-panel" id="sx-p-arch" role="tabpanel" aria-labelledby="sx-t-arch" data-name="Architecture" style="--accent:#1e6fd0">
+            <header class="sx-head">
+              <span class="sx-icon"><svg class="ic"><use href="#i-layers"/></svg></span>
+              <div class="sx-head-text"><h3>Architecture</h3><p class="sx-sum">Designs micro-frontend, offline-first and modular platforms that let large teams ship web and mobile features in parallel.</p></div>
+              <p class="sx-stat"><b>9</b> skills<span><b>6</b> shown in projects</span></p>
+            </header>
+            <ul class="sx-chips">
+              <li style="--i:0"><button class="sx-chip" type="button" aria-pressed="false" data-alias="design patterns">Clean Architecture</button></li>
+              <li style="--i:1"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="S" data-alias="ios patterns combine">MVVM</button></li>
+              <li style="--i:2"><button class="sx-chip" type="button" aria-pressed="false" data-alias="ios patterns">VIPER</button></li>
+              <li style="--i:3"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="S" data-alias="ios navigation patterns">Coordinator</button></li>
+              <li style="--i:4"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="P" data-alias="mfe module federation web">Micro-frontends</button></li>
+              <li style="--i:5"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="P" data-alias="monorepo build">Nx monorepo</button></li>
+              <li style="--i:6"><button class="sx-chip" type="button" aria-pressed="false" data-alias="events messaging kafka">Event-driven design</button></li>
+              <li style="--i:7"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="S C I K" data-alias="offline sync sqlite core data websockets">Offline-first design (WebSockets, Core Data, SQLite)</button></li>
+              <li style="--i:8"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="P" data-alias="design system components storybook">Atomic design systems (Storybook)</button></li>
+            </ul>
+          </section>
+          <section class="sx-panel" id="sx-p-ai" role="tabpanel" aria-labelledby="sx-t-ai" data-name="AI models &amp; agents" style="--accent:#5b5fc7">
+            <header class="sx-head">
+              <span class="sx-icon"><svg class="ic"><use href="#i-agent"/></svg></span>
+              <div class="sx-head-text"><h3>AI models &amp; agents</h3><p class="sx-sum">Builds LLM-powered AI agent features with tool calling, MCP, retrieval and guardrails.</p></div>
+              <p class="sx-stat"><b>11</b> skills<span><b>0</b> shown in projects</span></p>
+            </header>
+            <ul class="sx-chips">
+              <li style="--i:0"><button class="sx-chip" type="button" aria-pressed="false" data-alias="llm anthropic ai">Claude (Anthropic API)</button></li>
+              <li style="--i:1"><button class="sx-chip" type="button" aria-pressed="false" data-alias="llm chatgpt openai ai">OpenAI GPT</button></li>
+              <li style="--i:2"><button class="sx-chip" type="button" aria-pressed="false" data-alias="llm microsoft ai">Azure OpenAI</button></li>
+              <li style="--i:3"><button class="sx-chip" type="button" aria-pressed="false" data-alias="llm aws ai">Amazon Bedrock</button></li>
+              <li style="--i:4"><button class="sx-chip" type="button" aria-pressed="false" data-alias="agentic function calling llm">AI agents with tool calling</button></li>
+              <li style="--i:5"><button class="sx-chip" type="button" aria-pressed="false" data-alias="mcp agents llm">Model Context Protocol (MCP)</button></li>
+              <li style="--i:6"><button class="sx-chip" type="button" aria-pressed="false" data-alias="retrieval embeddings llm">RAG with vector search</button></li>
+              <li style="--i:7"><button class="sx-chip" type="button" aria-pressed="false" data-alias="llm prompts">Prompt engineering</button></li>
+              <li style="--i:8"><button class="sx-chip" type="button" aria-pressed="false" data-alias="evals safety llm">LLM evaluation and guardrails</button></li>
+              <li style="--i:9"><button class="sx-chip" type="button" aria-pressed="false" data-alias="llm framework agents">LangChain</button></li>
+              <li style="--i:10"><button class="sx-chip" type="button" aria-pressed="false" data-alias="llm framework agents">LangGraph</button></li>
+            </ul>
+          </section>
+          <section class="sx-panel" id="sx-p-aitools" role="tabpanel" aria-labelledby="sx-t-aitools" data-name="AI developer tools" style="--accent:#be3a6b">
+            <header class="sx-head">
+              <span class="sx-icon"><svg class="ic"><use href="#i-spark"/></svg></span>
+              <div class="sx-head-text"><h3>AI developer tools</h3><p class="sx-sum">Leads AI adoption for engineering teams, with agentic workflows for code review, test generation and CI/CD automation.</p></div>
+              <p class="sx-stat"><b>6</b> skills<span><b>5</b> shown in projects</span></p>
+            </header>
+            <ul class="sx-chips">
+              <li style="--i:0"><button class="sx-chip" type="button" aria-pressed="false" data-alias="ai coding assistant agentic">Claude Code</button></li>
+              <li style="--i:1"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="A" data-alias="ai coding assistant">GitHub Copilot</button></li>
+              <li style="--i:2"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="A" data-alias="ai coding assistant editor">Cursor</button></li>
+              <li style="--i:3"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="A" data-alias="ai openai llm">ChatGPT</button></li>
+              <li style="--i:4"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="A" data-alias="ai agents review">Agentic code review</button></li>
+              <li style="--i:5"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="A" data-alias="ai agents testing">AI test generation</button></li>
+            </ul>
+          </section>
+          <section class="sx-panel" id="sx-p-lang" role="tabpanel" aria-labelledby="sx-t-lang" data-name="Languages &amp; web" style="--accent:#1e4f91">
+            <header class="sx-head">
+              <span class="sx-icon"><svg class="ic"><use href="#i-braces"/></svg></span>
+              <div class="sx-head-text"><h3>Languages &amp; web</h3><p class="sx-sum">Works across TypeScript, Swift and Angular, sharing interfaces between the web and mobile apps.</p></div>
+              <p class="sx-stat"><b>9</b> skills<span><b>6</b> shown in projects</span></p>
+            </header>
+            <ul class="sx-chips">
+              <li style="--i:0"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="P" data-alias="ts javascript">TypeScript</button></li>
+              <li style="--i:1"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="C" data-alias="js web">JavaScript (ES6+)</button></li>
+              <li style="--i:2"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="S C" data-alias="ios apple">Swift</button></li>
+              <li style="--i:3"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="C" data-alias="ios apple objc">Objective-C</button></li>
+              <li style="--i:4"><button class="sx-chip" type="button" aria-pressed="false" data-alias="android">Kotlin</button></li>
+              <li style="--i:5"><button class="sx-chip" type="button" aria-pressed="false" data-alias="flutter">Dart</button></li>
+              <li style="--i:6"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="P S" data-alias="web typescript frontend">Angular</button></li>
+              <li style="--i:7"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="K" data-alias="web hybrid">HTML5</button></li>
+              <li style="--i:8"><button class="sx-chip" type="button" aria-pressed="false" data-alias="web styles">CSS3</button></li>
+            </ul>
+          </section>
+          <section class="sx-panel" id="sx-p-state" role="tabpanel" aria-labelledby="sx-t-state" data-name="State &amp; APIs" style="--accent:#0b8bb0">
+            <header class="sx-head">
+              <span class="sx-icon"><svg class="ic"><use href="#i-cycle"/></svg></span>
+              <div class="sx-head-text"><h3>State &amp; APIs</h3><p class="sx-sum">Shapes app state and data flow; an RTK Query caching layer cut render latency by <strong>28%</strong>.</p></div>
+              <p class="sx-stat"><b>8</b> skills<span><b>3</b> shown in projects</span></p>
+            </header>
+            <ul class="sx-chips">
+              <li style="--i:0"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="P S" data-alias="redux state cache react">Redux Toolkit (RTK Query)</button></li>
+              <li style="--i:1"><button class="sx-chip" type="button" aria-pressed="false" data-alias="state react">MobX</button></li>
+              <li style="--i:2"><button class="sx-chip" type="button" aria-pressed="false" data-alias="reactive ios">RxSwift</button></li>
+              <li style="--i:3"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="S" data-alias="reactive ios swift">Combine</button></li>
+              <li style="--i:4"><button class="sx-chip" type="button" aria-pressed="false" data-alias="flutter state">BLoC</button></li>
+              <li style="--i:5"><button class="sx-chip" type="button" aria-pressed="false" data-alias="reactive angular">RxJS</button></li>
+              <li style="--i:6"><button class="sx-chip" type="button" aria-pressed="false" data-alias="api graphql">GraphQL (Apollo)</button></li>
+              <li style="--i:7"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="K" data-alias="api http">REST</button></li>
+            </ul>
+          </section>
+          <section class="sx-panel" id="sx-p-test" role="tabpanel" aria-labelledby="sx-t-test" data-name="Testing &amp; quality" style="--accent:#b7791f">
+            <header class="sx-head">
+              <span class="sx-icon"><svg class="ic"><use href="#i-flask"/></svg></span>
+              <div class="sx-head-text"><h3>Testing &amp; quality</h3><p class="sx-sum">Builds quality into delivery, with Jest and Detox suites at <strong>85%+</strong> coverage and WCAG 2.1 AA accessibility.</p></div>
+              <p class="sx-stat"><b>7</b> skills<span><b>3</b> shown in projects</span></p>
+            </header>
+            <ul class="sx-chips">
+              <li style="--i:0"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="P" data-alias="unit tests javascript">Jest</button></li>
+              <li style="--i:1"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="P" data-alias="e2e tests react native">Detox</button></li>
+              <li style="--i:2"><button class="sx-chip" type="button" aria-pressed="false" data-alias="ios tests">XCTest</button></li>
+              <li style="--i:3"><button class="sx-chip" type="button" aria-pressed="false" data-alias="android tests">Espresso</button></li>
+              <li style="--i:4"><button class="sx-chip" type="button" aria-pressed="false" data-alias="e2e tests automation">Appium</button></li>
+              <li style="--i:5"><button class="sx-chip" type="button" aria-pressed="false" data-alias="test-driven behaviour-driven">TDD/BDD</button></li>
+              <li style="--i:6"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="P" data-alias="a11y accessibility">WCAG 2.1 AA accessibility</button></li>
+            </ul>
+          </section>
+          <section class="sx-panel" id="sx-p-cloud" role="tabpanel" aria-labelledby="sx-t-cloud" data-name="Cloud &amp; DevOps" style="--accent:#1e6fd0">
+            <header class="sx-head">
+              <span class="sx-icon"><svg class="ic"><use href="#i-cloud"/></svg></span>
+              <div class="sx-head-text"><h3>Cloud &amp; DevOps</h3><p class="sx-sum">Modernized CI/CD with Jenkins, Fastlane, SonarQube and CodePush, cutting release time from <strong>4 hours to under 45 minutes</strong>.</p></div>
+              <p class="sx-stat"><b>11</b> skills<span><b>6</b> shown in projects</span></p>
+            </header>
+            <ul class="sx-chips">
+              <li style="--i:0"><button class="sx-chip" type="button" aria-pressed="false" data-alias="cloud amazon serverless">AWS (Lambda, API Gateway, DynamoDB, S3, SNS/SQS, Cognito)</button></li>
+              <li style="--i:1"><button class="sx-chip" type="button" aria-pressed="false" data-alias="cloud microsoft">Azure</button></li>
+              <li style="--i:2"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="P" data-alias="fcm push cloud google">Firebase</button></li>
+              <li style="--i:3"><button class="sx-chip" type="button" aria-pressed="false" data-alias="events streaming messaging">Kafka</button></li>
+              <li style="--i:4"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="P" data-alias="ci cd ci/cd pipeline">Jenkins</button></li>
+              <li style="--i:5"><button class="sx-chip" type="button" aria-pressed="false" data-alias="ci cd ci/cd pipeline">GitHub Actions</button></li>
+              <li style="--i:6"><button class="sx-chip" type="button" aria-pressed="false" data-alias="ci cd ci/cd pipeline">Bamboo</button></li>
+              <li style="--i:7"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="P" data-alias="ci cd ci/cd release ios android">Fastlane</button></li>
+              <li style="--i:8"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="P" data-alias="ota over-the-air updates">CodePush</button></li>
+              <li style="--i:9"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="P" data-alias="quality gates code quality">SonarQube</button></li>
+              <li style="--i:10"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="P" data-alias="feature flags trunk-based">LaunchDarkly</button></li>
+            </ul>
+          </section>
+          <section class="sx-panel" id="sx-p-sec" role="tabpanel" aria-labelledby="sx-t-sec" data-name="Security &amp; compliance" style="--accent:#138a63">
+            <header class="sx-head">
+              <span class="sx-icon"><svg class="ic"><use href="#i-shield"/></svg></span>
+              <div class="sx-head-text"><h3>Security &amp; compliance</h3><p class="sx-sum">Meets <strong>HIPAA, PCI-DSS and GDPR</strong> requirements with strong encryption, certificate pinning and OAuth 2.0/OIDC sign-in.</p></div>
+              <p class="sx-stat"><b>8</b> skills<span><b>7</b> shown in projects</span></p>
+            </header>
+            <ul class="sx-chips">
+              <li style="--i:0"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="P" data-alias="auth sign-in identity ping sso">OAuth 2.0/OIDC</button></li>
+              <li style="--i:1"><button class="sx-chip" type="button" aria-pressed="false" data-alias="auth tokens">JWT</button></li>
+              <li style="--i:2"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="S" data-alias="encryption certificates">PKI/TLS</button></li>
+              <li style="--i:3"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="P S" data-alias="tls security">Certificate pinning</button></li>
+              <li style="--i:4"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="S C" data-alias="encryption">AES-256</button></li>
+              <li style="--i:5"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="P" data-alias="healthcare compliance phi">HIPAA</button></li>
+              <li style="--i:6"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="S" data-alias="payments compliance">PCI-DSS</button></li>
+              <li style="--i:7"><button class="sx-chip has-use" type="button" aria-pressed="false" data-use="S" data-alias="privacy compliance">GDPR</button></li>
+            </ul>
+          </section>
+          <p class="sx-empty" hidden>No skills match that search. Try a platform (iOS, Android), a tool (Jenkins) or a standard (HIPAA).</p>
+          <article class="sx-detail" aria-live="polite" hidden></article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= awards, certifications & education ================= -->
+  <section id="recognition" class="section section-tint edu" aria-labelledby="recognition-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="recognition-title" class="section-title">Awards &amp; certifications</h2>
+        <p class="section-note">Recognition, training and education</p>
+      </div>
+
+      <!-- awards: the lead item, a gold track read left to right -->
+      <article class="honors" id="awards" data-edu-reveal aria-labelledby="awards-title">
+        <span class="hon-spark s1" aria-hidden="true"></span><span class="hon-spark s2" aria-hidden="true"></span><span class="hon-spark s3" aria-hidden="true"></span><span class="hon-spark s4" aria-hidden="true"></span>
+        <header class="hon-head">
+          <div>
+            <p class="edu-kicker">Recognition</p>
+            <h3 id="awards-title" class="hon-title">Honors &amp; awards</h3>
+          </div>
+          <ul class="hon-stats">
+            <li><b>4</b><span>awards since 2019</span></li>
+            <li><b>2&times;</b><span>Best Execution Mindset</span></li>
+            <li><b>2</b><span>employers</span></li>
+          </ul>
+        </header>
+        <ol class="hon-track">
+            <li class="hon" style="--i:0">
+              <span class="hon-medal" aria-hidden="true"><svg class="ic"><use href="#i-trophy"/></svg></span>
+              <div class="hon-card">
+                <span class="hon-year">2019</span>
+                <b class="hon-name">Department Champ</b>
+                <span class="hon-org">IBS Software</span>
+              </div>
+            </li>
+            <li class="hon" style="--i:1">
+              <span class="hon-medal" aria-hidden="true"><svg class="ic"><use href="#i-trophy"/></svg></span>
+              <div class="hon-card">
+                <span class="hon-year">2020</span>
+                <b class="hon-name">Excellence Award</b>
+                <span class="hon-org">IBS Software</span>
+              </div>
+            </li>
+            <li class="hon" style="--i:2">
+              <span class="hon-medal" aria-hidden="true"><svg class="ic"><use href="#i-trophy"/></svg></span>
+              <div class="hon-card">
+                <span class="hon-year">2022</span>
+                <b class="hon-name">Best Execution Mindset Award</b>
+                <span class="hon-org">UST</span>
+              </div>
+            </li>
+            <li class="hon is-featured" style="--i:3">
+              <span class="hon-medal" aria-hidden="true"><svg class="ic"><use href="#i-trophy"/></svg></span>
+              <div class="hon-card">
+                <span class="hon-year">2024</span>
+                <b class="hon-name">Best Execution Mindset Award</b>
+                <span class="hon-org">UST</span>
+                <span class="hon-tag">Awarded a 2nd time</span>
+              </div>
+            </li>
+        </ol>
+      </article>
+
+      <!-- certifications: a list that grows as more are added; filters and count come from the list -->
+      <div class="certs" id="certifications">
+        <div class="certs-intro">
+          <p class="edu-kicker">Credentials</p>
+          <h3 class="certs-title">Certifications &amp; training <span class="certs-count">5</span></h3>
+          <p class="certs-note">Select one to see the related skills.</p>
+          <div class="cert-filters" role="group" aria-label="Filter by topic" hidden></div>
+          <p class="sr-only cert-status" role="status" aria-live="polite"></p>
+        </div>
+        <ul class="cert-list" data-edu-reveal>
+          <li class="cert" data-topic="Compliance" style="--i:0;--a:#4fdc94;--b:#138a63">
+            <a class="cert-row" href="#skills" data-sx-tab="sec" data-sx-skill="HIPAA">
+              <span class="cert-badge" aria-hidden="true"><span class="cert-hex"><svg class="ic"><use href="#i-shield"/></svg></span></span>
+              <span class="cert-main"><b class="cert-name">HIPAA Privacy and Security</b><span class="cert-meta"><span class="cert-topic">Compliance</span><span class="cert-by"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.6 6.3 5 8.6l4.4-5"/></svg>Anthem certified</span></span></span>
+              <span class="cert-go"><span class="cg-text">Related skills</span><span class="cg-arrow" aria-hidden="true">→</span></span>
+            </a>
+          </li>
+          <li class="cert" data-topic="Architecture" style="--i:1;--a:#7b97e6;--b:#1e3f86">
+            <a class="cert-row" href="#skills" data-sx-tab="arch">
+              <span class="cert-badge" aria-hidden="true"><span class="cert-hex"><svg class="ic"><use href="#i-layers"/></svg></span></span>
+              <span class="cert-main"><b class="cert-name">Software Architecture: From Developer to Architect</b><span class="cert-meta"><span class="cert-topic">Architecture</span></span></span>
+              <span class="cert-go"><span class="cg-text">Related skills</span><span class="cg-arrow" aria-hidden="true">→</span></span>
+            </a>
+          </li>
+          <li class="cert" data-topic="Mobile architecture" style="--i:2;--a:#5aa7ff;--b:#1551cb">
+            <a class="cert-row" href="#skills" data-sx-tab="mobile">
+              <span class="cert-badge" aria-hidden="true"><span class="cert-hex"><svg class="ic"><use href="#i-mobile"/></svg></span></span>
+              <span class="cert-main"><b class="cert-name">iOS App Development: Design Patterns for Mobile Architecture</b><span class="cert-meta"><span class="cert-topic">Mobile architecture</span></span></span>
+              <span class="cert-go"><span class="cg-text">Related skills</span><span class="cg-arrow" aria-hidden="true">→</span></span>
+            </a>
+          </li>
+          <li class="cert" data-topic="Applied AI" style="--i:3;--a:#b195ff;--b:#5834cd">
+            <a class="cert-row" href="#skills" data-sx-tab="aitools" data-sx-skill="Cursor">
+              <span class="cert-badge" aria-hidden="true"><span class="cert-hex"><svg class="ic"><use href="#i-agent"/></svg></span></span>
+              <span class="cert-main"><b class="cert-name">AI for Developers with GitHub Copilot, Cursor AI and ChatGPT</b><span class="cert-meta"><span class="cert-topic">Applied AI</span></span></span>
+              <span class="cert-go"><span class="cg-text">Related skills</span><span class="cg-arrow" aria-hidden="true">→</span></span>
+            </a>
+          </li>
+          <li class="cert" data-topic="Applied AI" style="--i:4;--a:#ff8fbf;--b:#c2306c">
+            <a class="cert-row" href="#skills" data-sx-tab="aitools" data-sx-skill="GitHub Copilot">
+              <span class="cert-badge" aria-hidden="true"><span class="cert-hex"><svg class="ic"><use href="#i-spark"/></svg></span></span>
+              <span class="cert-main"><b class="cert-name">GitHub Copilot Beginner to Pro: AI for Coding and Development</b><span class="cert-meta"><span class="cert-topic">Applied AI</span></span></span>
+              <span class="cert-go"><span class="cg-text">Related skills</span><span class="cg-arrow" aria-hidden="true">→</span></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- education: one compact card -->
+      <div class="edu-foot" id="education" data-edu-reveal>
+        <div class="edu-degree">
+          <span class="ef-logo"><img src="assets/img/logos/cusat.png" alt="" width="160" height="200" loading="lazy"></span>
+          <p class="ef-text"><span class="ef-label">Education</span><b>Bachelor of Technology, Computer Science and Engineering</b><span>Cochin University of Science and Technology (CUSAT), Kerala, India</span></p>
+          <span class="ef-year">2013</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============================ footer ============================ -->
+<footer class="site-footer">
+  <figure class="wrap footer-quote">
+    <svg class="fq-art" viewBox="0 0 72 52" aria-hidden="true">
+      <path class="fq-l3" d="M36 30 14 40l22 10 22-10z"/>
+      <path class="fq-l2" d="M36 21 14 31l22 10 22-10z"/>
+      <path class="fq-l1" d="M36 12 14 22l22 10 22-10z"/>
+    </svg>
+    <blockquote><p>“Simplicity is prerequisite for reliability.”</p></blockquote>
+    <figcaption>Edsger W. Dijkstra</figcaption>
+  </figure>
+  <div class="wrap footer-grid">
+    <div class="footer-id">
+      <p class="footer-name">Binso Palappillil Babu</p>
+      <p>Mobile &amp; Enterprise Solutions Architect · Engineering Leader</p>
+    </div>
+    <p class="footer-loc">
+      <span class="fl-place"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Richmond, Virginia</span>
+      <span class="fl-auth"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.6 6.3 5 8.6l4.4-5"/></svg>H-1B visa holder · Authorized to work in the U.S.</span>
+    </p>
+    <ul class="footer-links">
+      <li>
+        <a class="footer-cta" href="mailto:binsobabu@gmail.com">
+          <svg aria-hidden="true"><use href="#i-mail"/></svg>Contact me
+        </a>
+      </li>
+    </ul>
+    <form class="footer-note" novalidate>
+      <label class="fn-label" for="fn-msg">Leave a note</label>
+      <textarea id="fn-msg" name="message" rows="3" maxlength="1000" placeholder="Write a comment, an opportunity or a question..."></textarea>
+      <div class="fn-row">
+        <input type="email" name="email" placeholder="Your email (optional)" aria-label="Your email, optional, for a reply">
+        <button type="submit">Send note</button>
+      </div>
+      <p class="fn-status" role="status" aria-live="polite"></p>
+    </form>
+    <a class="footer-qr" href="assets/contact/binso-babu.vcf" download>
+      <img src="assets/contact/contact-qr.svg" width="132" height="132" alt="QR code that saves Binso's contact card">
+      <span class="fq-text"><b>Scan to save my contact</b><span>Name, title, email and LinkedIn in one card. Tap to download.</span></span>
+    </a>
+  </div>
+  <div class="wrap footer-base"><p>Last updated December 2026</p></div>
+  <p class="wrap footer-thanks">Thank you for visiting.</p>
+</footer>
+
+<button class="to-top" type="button" aria-label="Back to top" hidden><svg aria-hidden="true"><use href="#i-arrow-up"/></svg></button>
+
+<!-- CV preview (main.js) -->
+<dialog class="cv-modal" aria-labelledby="cvm-title">
+  <div class="cvm-head">
+    <p class="cvm-title" id="cvm-title">Binso Palappillil Babu · CV</p>
+    <a class="cvm-btn" href="assets/Binso_Babu_CV.pdf" download><svg class="btn-icon" aria-hidden="true"><use href="#i-download"/></svg>Download</a>
+    <a class="cvm-btn cvm-ghost" href="assets/Binso_Babu_CV.pdf" target="_blank" rel="noopener">Open in new tab</a>
+    <button class="cvm-close" type="button" aria-label="Close the CV preview">&times;</button>
+  </div>
+  <iframe class="cvm-frame" title="CV of Binso Palappillil Babu (PDF)"></iframe>
+</dialog>
+
+<!-- Chat assistant: answers common questions from this page; no AI service, nothing stored. -->
+<div class="chat">
+  <button class="chat-launch" type="button" aria-expanded="false" aria-controls="chat-panel" aria-label="Chat with me about Binso’s work">
+    <svg class="bot-face" viewBox="0 0 32 32" aria-hidden="true">
+      <line x1="16" y1="3.5" x2="16" y2="8" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="16" cy="3.2" r="2.1" fill="#7cc8ff"/>
+      <rect x="2" y="14" width="3" height="7" rx="1.5" fill="#fff"/>
+      <rect x="27" y="14" width="3" height="7" rx="1.5" fill="#fff"/>
+      <rect x="5" y="8" width="22" height="19" rx="6" fill="#fff"/>
+      <rect x="8" y="11.5" width="16" height="9" rx="4.5" fill="#163c70"/>
+      <g class="bot-eyes"><circle cx="12.5" cy="16" r="2" fill="#7cc8ff"/><circle cx="19.5" cy="16" r="2" fill="#7cc8ff"/></g>
+      <path d="M12.5 23.3q3.5 1.8 7 0" fill="none" stroke="#163c70" stroke-width="1.6" stroke-linecap="round"/>
+    </svg>
+    <span class="launch-text">Chat with me</span>
+    <!-- A small robot sitting on the button, saying hi and waving now and then. -->
+    <span class="bot-mascot" aria-hidden="true">
+      <span class="bot-hi">Hi!</span>
+      <svg viewBox="0 0 48 56">
+        <line x1="24" y1="3" x2="24" y2="9" stroke="#1e4f91" stroke-width="2" stroke-linecap="round"/>
+        <circle class="bot-tip" cx="24" cy="3" r="2.6" fill="#7cc8ff"/>
+        <path d="M15 34q-5 3-5 8" fill="none" stroke="#1e4f91" stroke-width="3" stroke-linecap="round"/>
+        <rect x="18" y="43" width="4.5" height="7" rx="2" fill="#1e4f91"/>
+        <rect x="25.5" y="43" width="4.5" height="7" rx="2" fill="#1e4f91"/>
+        <rect x="15" y="29" width="18" height="16" rx="5" fill="#fff" stroke="#1e4f91" stroke-width="1.6"/>
+        <circle class="bot-light" cx="24" cy="37" r="2.4" fill="#3ddc97"/>
+        <rect x="9.5" y="8.5" width="29" height="21" rx="7.5" fill="#fff" stroke="#1e4f91" stroke-width="1.6"/>
+        <rect x="13.5" y="12.5" width="21" height="11.5" rx="5.75" fill="#163c70"/>
+        <g class="bot-eyes"><circle cx="19.5" cy="18.2" r="2.3" fill="#7cc8ff"/><circle cx="28.5" cy="18.2" r="2.3" fill="#7cc8ff"/></g>
+        <circle cx="13.6" cy="26" r="1.7" fill="#f4a3b8" opacity="0.8"/>
+        <circle cx="34.4" cy="26" r="1.7" fill="#f4a3b8" opacity="0.8"/>
+        <path d="M20.8 26.6q3.2 1.8 6.4 0" fill="none" stroke="#1e4f91" stroke-width="1.5" stroke-linecap="round"/>
+        <g class="bot-wave">
+          <path d="M32.5 33.5q6-1.5 9.5-8" fill="none" stroke="#1e4f91" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="43" cy="22.5" r="3.4" fill="#fff" stroke="#1e4f91" stroke-width="1.6"/>
+        </g>
+      </svg>
+    </span>
+  </button>
+  <section id="chat-panel" class="chat-panel" aria-label="Chat assistant" hidden>
+    <header class="chat-head">
+      <span class="chat-avatar" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="5" y="9" width="22" height="17" rx="5" fill="#1e4f91"/><path d="M16 4.5V9" stroke="#1e4f91" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="4" r="2" fill="#1e4f91"/><g class="bot-eyes" fill="#fff"><rect x="11" y="14" width="3" height="5" rx="1.5"/><rect x="18" y="14" width="3" height="5" rx="1.5"/></g></svg></span>
+      <div><p class="chat-title">Binso’s assistant</p><p class="chat-sub">Answers from this site · can pass on a message</p></div>
+      <button class="chat-close" type="button" aria-label="Close chat">&times;</button>
+    </header>
+    <div class="chat-log" role="log" aria-live="polite"></div>
+    <div class="chat-chips"></div>
+    <form class="chat-form">
+      <input class="chat-input" type="text" maxlength="600" placeholder="Ask about experience, AI, skills..." aria-label="Your question">
+      <button class="chat-send" type="submit" aria-label="Send"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20.5 21 12 3 3.5l2.5 8.5z"/></svg></button>
+    </form>
+  </section>
+</div>
+
+<script src="assets/js/main.js?v=11" defer></script>
+<script src="assets/js/band-video.js?v=4" defer></script>
+<script src="assets/js/phone.js?v=3" defer></script>
+<script src="assets/js/skills.js?v=2" defer></script>
+<script src="assets/js/expertise.js?v=1" defer></script>
+<script src="assets/js/edu.js?v=4" defer></script>
+<script src="assets/js/chat.js?v=2" defer></script>
+</body>
+</html>
