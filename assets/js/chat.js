@@ -8,7 +8,7 @@
 (() => {
   const EMAIL = 'binsobabu@gmail.com';
   const LINKEDIN = 'https://www.linkedin.com/in/binso-babu-65109919';
-  const CV = 'assets/Binso_Babu_CV.pdf?v=4'; // bump ?v= with each new CV, in index.html too
+  const CV = 'assets/Binso_Babu_CV.pdf?v=5'; // bump ?v= with each new CV, in index.html too
 
   const root = document.querySelector('.chat');
   if (!root) return;
@@ -108,7 +108,7 @@
         <ul><li><strong>Software Architect I</strong>, UST (Elevance Health), 2021 – present</li>
         <li><strong>Solution Architect</strong>, IBS Software (The Ritz-Carlton Yacht Collection), 2019 – 2021</li>
         <li><strong>Senior Software Engineer</strong>, UST (Sony Pictures, Warner Bros., Universal), 2016 – 2019</li>
-        <li><strong>Senior Software Engineer</strong>, Intellipattern Software Solutions, 2013 – 2016</li>
+        <li><strong>Senior Software Engineer</strong>, Intellipattern Software Solutions (IMACC), 2013 – 2016</li>
         <li><strong>Software Developer</strong>, Orion India Systems (KPMG), 2011 – 2013</li></ul>${link('#experience', 'See full experience')}`,
     },
     {
