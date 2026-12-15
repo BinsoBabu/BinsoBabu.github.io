@@ -8,7 +8,7 @@
 (() => {
   const EMAIL = 'binsobabu@gmail.com';
   const LINKEDIN = 'https://www.linkedin.com/in/binso-babu-65109919';
-  const CV = 'assets/Binso_Babu_CV.pdf';
+  const CV = 'assets/Binso_Babu_CV.pdf?v=2'; // bump ?v= with each new CV, in index.html too
 
   const root = document.querySelector('.chat');
   if (!root) return;
