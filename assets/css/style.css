@@ -1044,7 +1044,17 @@ button { font: inherit; color: inherit; }
 .xp-head { display: flex; align-items: flex-start; gap: 14px; }
 .xp-heading { flex: 1; min-width: 0; }
 .xp-title { margin: 0; font-size: 1.1rem; font-weight: 700; line-height: 1.3; color: var(--ink); }
-.xp-org { margin: 2px 0 0; font-size: 0.93rem; color: var(--blue-deep); }
+/* Positions follow the CV (option B): "Title | Company" on one line, client in italics below. */
+.xp-title { color: var(--blue-deep); }
+.xp-heading { container-type: inline-size; }
+.xp-at { display: inline-block; font-weight: 600; font-size: 0.94em; color: var(--ink); }
+.xp-bar { margin: 0 0.5em; font-weight: 400; color: #9aa6b8; }
+.xp-org { margin: 2px 0 0; font-size: 0.93rem; font-style: italic; color: #465366; }
+/* When the longest heading (543px) no longer fits on one line, every company moves under its title. */
+@container (max-width: 560px) {
+  .xp-at { display: block; margin-top: 1px; }
+  .xp-bar { display: none; }
+}
 .xp-loc { margin: 0; font-size: 0.86rem; color: var(--slate); }
 .xp-type { flex: none; padding: 2px 10px; border-radius: 12px; font-size: 0.76rem; font-weight: 700; background: #e8eef7; color: var(--blue); }
 .xp-type-eng { background: var(--green-tint); color: var(--green); }
