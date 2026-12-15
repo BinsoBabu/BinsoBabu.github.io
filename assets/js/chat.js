@@ -41,7 +41,7 @@
       id: 'current',
       words: ['current', 'now', 'today', 'present', 'ust', 'elevance', 'anthem', 'sydney', 'provider finder', 'job'],
       chips: ['Provider Finder results', 'AI work', 'Contact'],
-      answer: () => `Since May 2021 Binso has been a <strong>Software Architect I at UST</strong>, working for Elevance Health (Anthem) in Richmond, VA. He architected the end-to-end redesign of the Provider Finder module in the Sydney Health app, used by 10M+ people, as a micro-frontend platform on an Nx monorepo (React Native with Hermes and Angular 14) with a shared Storybook component library. ${link('#work', 'See the project')}`,
+      answer: () => `Since May 2021 Binso has been a <strong>Software Architect I at UST</strong>, working for Elevance Health (Anthem) in Richmond, VA. He architected the end-to-end redesign of the Provider Finder module in the Sydney Health app, used by 10M+ people, as a micro-frontend platform on an Nx monorepo (React Native with Hermes and Angular 14) with a shared Storybook component library. ${link('#projects', 'See the project')}`,
     },
     {
       id: 'results',
@@ -61,7 +61,7 @@
         <ul><li><strong>Team adoption</strong>: introduced AI coding assistants (GitHub Copilot, Cursor, ChatGPT) across the engineering team</li>
         <li><strong>Agentic workflows</strong>: AI agents in code review, test generation and CI/CD automation</li>
         <li><strong>Product features</strong>: LLM-powered AI agent features using tool calling, MCP and retrieval-augmented generation</li></ul>
-        Models and tools include Claude (Anthropic API), OpenAI GPT, Azure OpenAI, Amazon Bedrock, LangChain, LangGraph and Claude Code. ${link('#work', 'See AI-assisted engineering')}`,
+        Models and tools include Claude (Anthropic API), OpenAI GPT, Azure OpenAI, Amazon Bedrock, LangChain, LangGraph and Claude Code. ${link('#projects', 'See AI-assisted engineering')}`,
     },
     {
       id: 'architecture',
@@ -83,7 +83,7 @@
       id: 'ship',
       words: ['ship', 'ritz', 'yacht', 'cruise', 'ibs', 'passport', 'mrz', 'check-in', 'hospitality', 'ship operations'],
       chips: ['Security', 'Leadership', 'Experience'],
-      answer: () => `As Solution Architect at IBS Software (2019–2021), Binso delivered <strong>3 mission-critical apps</strong> for The Ritz-Carlton Yacht Collection: Point of Sale, iCheck-In and Gangway/Muster-In, all built offline-first for use at sea. His MRZ passport scanner reads passports in <strong>under 2 seconds</strong> at <strong>99%+ accuracy</strong>, cutting check-in time by about 60%. ${link('#work', 'See the project')}`,
+      answer: () => `As Solution Architect at IBS Software (2019–2021), Binso delivered <strong>3 mission-critical apps</strong> for The Ritz-Carlton Yacht Collection: Point of Sale, iCheck-In and Gangway/Muster-In, all built offline-first for use at sea. His MRZ passport scanner reads passports in <strong>under 2 seconds</strong> at <strong>99%+ accuracy</strong>, cutting check-in time by about 60%. ${link('#projects', 'See the project')}`,
     },
     {
       id: 'security',

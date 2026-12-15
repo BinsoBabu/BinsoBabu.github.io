@@ -27,19 +27,19 @@
       title: 'Solution &amp; Enterprise Architecture',
       text: 'I lead architecture for Elevance Health’s <strong>Sydney Health Provider Finder</strong>: a micro-frontend, Nx monorepo platform with a shared component library across the web and mobile apps.',
       extra: metric('10M+', 'people use the Sydney Health app'),
-      cta: { label: 'Explore the project', href: '#work', tab: 'provider' },
+      cta: { label: 'Explore the project', href: '#projects', tab: 'provider' },
     },
     mobile: {
       title: 'Mobile Platform Strategy',
       text: 'Fifteen years of mobile and enterprise work: a health app for millions, offline-first apps used at sea, and a secure iPad app for film studios.',
       extra: metrics([['10M+', 'health app users'], ['3', 'ship apps, offline-first'], ['500+', 'studio executives']]),
-      cta: { label: 'See the ship apps', href: '#work', tab: 'ship' },
+      cta: { label: 'See the ship apps', href: '#projects', tab: 'ship' },
     },
     mfe: {
       title: 'Micro-Frontend Architecture',
       text: 'I redesigned the Provider Finder as micro-frontends on an <strong>Nx monorepo</strong> (React Native with Hermes and Angular 14) with a shared Storybook component library.',
       extra: metrics([['~35%', 'shorter feature cycle time'], ['28%', 'lower render latency']]),
-      cta: { label: 'Explore the project', href: '#work', tab: 'provider' },
+      cta: { label: 'Explore the project', href: '#projects', tab: 'provider' },
     },
     ai: {
       title: 'AI Agents &amp; LLM Integration',
@@ -51,13 +51,13 @@
       title: 'Agentic Engineering Workflows',
       text: 'I bring AI agents into everyday delivery: they review code, generate tests and automate CI/CD.',
       extra: steps(['Review the code', 'Generate the tests', 'Run CI/CD']),
-      cta: { label: 'See how', href: '#work', tab: 'ai' },
+      cta: { label: 'See how', href: '#projects', tab: 'ai' },
     },
     adopt: {
       title: 'AI Adoption &amp; Enablement',
       text: 'I led AI adoption for the engineering team, introducing AI coding assistants and agentic workflows to raise delivery speed and software quality.',
       extra: chips(['GitHub Copilot', 'Cursor', 'ChatGPT', 'Claude Code']),
-      cta: { label: 'See how', href: '#work', tab: 'ai' },
+      cta: { label: 'See how', href: '#projects', tab: 'ai' },
     },
     lead: {
       title: 'Engineering Leadership',

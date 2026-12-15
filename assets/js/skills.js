@@ -60,7 +60,7 @@
       const until = current ? 'present' : year(Math.max(...keys.map((k) => ROLES[k].to)));
       const list = keys.map((k) => {
         const r = ROLES[k];
-        const href = r.tab ? '#work' : r.href;
+        const href = r.tab ? '#projects' : r.href;
         return `<li><span class="sx-d-dot" aria-hidden="true"></span><span class="sx-d-text"><span class="sx-d-org">${r.org}</span><span class="sx-d-what">${r.what} · ${year(r.from)} – ${year(r.to)}</span></span><a class="sx-d-link" href="${href}"${r.tab ? ` data-tab="${r.tab}"` : ''}>${r.link} <span aria-hidden="true">→</span></a></li>`;
       }).join('');
       body = `<p class="sx-d-meta">Shown in ${keys.length} project${keys.length > 1 ? 's' : ''} · ${year(from)} – ${until}</p>${timeline(keys)}<ul class="sx-d-list">${list}</ul>`;
