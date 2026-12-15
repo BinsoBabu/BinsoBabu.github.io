@@ -8,7 +8,7 @@
 (() => {
   const EMAIL = 'binsobabu@gmail.com';
   const LINKEDIN = 'https://www.linkedin.com/in/binso-babu';
-  const CV = 'assets/Binso_Babu_CV.pdf?v=7'; // bump ?v= with each new CV, in index.html too
+  const CV = 'assets/Binso_Babu_CV.pdf?v=8'; // bump ?v= with each new CV, in index.html too
 
   const root = document.querySelector('.chat');
   if (!root) return;
@@ -31,7 +31,7 @@
       id: 'about',
       words: ['who', 'about', 'summary', 'introduce', 'yourself', 'background', 'what do you do', 'tell me'],
       chips: ['Current role', 'AI work', 'Experience'],
-      answer: () => `Binso is a solutions architect and engineering leader with <strong>15 years</strong> of experience building secure, large-scale mobile and enterprise platforms for healthcare, hospitality and media.
+      answer: () => `Binso is a mobile architect and engineering leader with <strong>15 years</strong> of experience building secure, large-scale mobile and enterprise platforms for healthcare, hospitality and media.
         <ul><li><strong>Architecture at scale</strong>: leads architecture for Elevance Health’s Sydney Health Provider Finder, used by 10M+ people</li>
         <li><strong>Leadership</strong>: has directed cross-functional teams of up to 12</li>
         <li><strong>Applied AI</strong>: builds LLM-powered AI agent features and leads AI adoption</li>
